@@ -1,0 +1,4003 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <!-- ================== CẤU HÌNH CƠ BẢN & SEO ================== -->
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+
+    <title>
+      Phòng Chống Bạo Lực Học Đường - Hãy Nói Không Với Bạo Lực!
+    </title>
+
+    <meta
+      name="description"
+      content="Website tuyên truyền phòng, chống bạo lực học đường với infographic, video, tài liệu, form báo cáo, hướng dẫn phòng tránh cho học sinh, giáo viên và phụ huynh."
+    />
+    <meta
+      name="keywords"
+      content="bạo lực học đường, phòng chống bạo lực, an toàn học đường, tuyên truyền, học sinh, giáo viên, phụ huynh, báo cáo bạo lực"
+    />
+    <meta
+      name="author"
+      content="Chương trình An Toàn Học Đường"
+    />
+    <link
+      rel="canonical"
+      href="https://antoanhocduong.vn"
+    />
+
+    <!-- Open Graph -->
+    <meta
+      property="og:title"
+      content="Phòng Chống Bạo Lực Học Đường - Hãy Nói Không Với Bạo Lực!"
+    />
+    <meta
+      property="og:description"
+      content="Chung tay xây dựng môi trường học đường an toàn – thân thiện – văn minh. Mỗi học sinh là một người hùng khi biết lên tiếng!"
+    />
+    <meta
+      property="og:type"
+      content="website"
+    />
+    <meta
+      property="og:locale"
+      content="vi_VN"
+    />
+    <meta
+      property="og:url"
+      content="https://antoanhocduong.vn"
+    />
+    <meta
+      property="og:image"
+      content="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1200&h=630&fit=crop"
+    />
+
+    <!-- Twitter Card -->
+    <meta
+      name="twitter:card"
+      content="summary_large_image"
+    />
+    <meta
+      name="twitter:title"
+      content="Phòng Chống Bạo Lực Học Đường"
+    />
+    <meta
+      name="twitter:description"
+      content="Hãy nói không với bạo lực học đường! Chung tay bảo vệ học sinh."
+    />
+    <meta
+      name="twitter:image"
+      content="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1200&h=630&fit=crop"
+    />
+
+    <!-- Structured Data: Website -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "An Toàn Học Đường",
+        "url": "https://antoanhocduong.vn",
+        "description": "Website tuyên truyền phòng chống bạo lực học đường với infographic, video, tài liệu và form báo cáo.",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://antoanhocduong.vn/search?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    </script>
+
+    <!-- Structured Data: Organization -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Chương trình An Toàn Học Đường",
+        "url": "https://antoanhocduong.vn",
+        "logo": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=300&h=300&fit=crop",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+84-1800-1567",
+          "contactType": "customer service",
+          "availableLanguage": "Vietnamese"
+        }
+      }
+    </script>
+
+    <!-- Font tiếng Việt -->
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ================== CSS TOÀN TRANG ================== -->
+    <style>
+      /* ------------------ BIẾN MÀU (HSL) ------------------ */
+      :root {
+        /* Xanh dương chủ đạo */
+        --primary-h: 210;
+        --primary-s: 100%;
+        --primary-l: 50%;
+
+        --primary: hsl(var(--primary-h), var(--primary-s), var(--primary-l));
+        --primary-light: hsl(210, 100%, 95%);
+        --primary-glow: hsl(210, 100%, 60%);
+        --primary-foreground: hsl(0, 0%, 100%);
+
+        /* Nền sáng, không dùng nền đen */
+        --background: hsl(45, 30%, 98%);
+        --foreground: hsl(220, 30%, 20%);
+        --muted: hsl(210, 20%, 96%);
+        --muted-foreground: hsl(220, 15%, 45%);
+
+        /* Viền & input */
+        --border: hsl(210, 30%, 90%);
+        --input: hsl(210, 30%, 88%);
+        --ring: var(--primary);
+
+        /* Màu phụ tươi sáng */
+        --secondary: hsl(45, 100%, 92%);
+        --secondary-foreground: hsl(45, 80%, 25%);
+
+        --pastel-green: hsl(140, 50%, 85%);
+        --pastel-green-foreground: hsl(140, 50%, 25%);
+
+        --soft-orange: hsl(30, 100%, 88%);
+        --soft-orange-foreground: hsl(30, 80%, 30%);
+
+        --light-purple: hsl(270, 50%, 92%);
+        --light-purple-foreground: hsl(270, 50%, 30%);
+
+        --coral: hsl(15, 90%, 75%);
+        --coral-foreground: hsl(15, 90%, 25%);
+
+        --sky-blue: hsl(200, 90%, 90%);
+        --sky-blue-foreground: hsl(200, 80%, 30%);
+
+        --peach: hsl(18, 90%, 88%);
+        --peach-foreground: hsl(18, 80%, 30%);
+
+        /* Card & popover */
+        --card: hsl(0, 0%, 100%);
+        --card-foreground: var(--foreground);
+        --popover: hsl(0, 0%, 100%);
+        --popover-foreground: var(--foreground);
+
+        /* Destructive */
+        --destructive: hsl(0, 84%, 60%);
+        --destructive-foreground: hsl(0, 0%, 100%);
+
+        /* Radius */
+        --radius-lg: 1.25rem;
+        --radius-xl: 1.75rem;
+        --radius-2xl: 2.25rem;
+
+        /* Gradient */
+        --gradient-hero: linear-gradient(
+          135deg,
+          hsl(210, 100%, 50%) 0%,
+          hsl(190, 100%, 50%) 35%,
+          hsl(170, 80%, 50%) 70%,
+          hsl(45, 100%, 60%) 100%
+        );
+
+        --gradient-card: linear-gradient(
+          135deg,
+          hsl(0, 0%, 100%) 0%,
+          hsl(210, 30%, 98%) 100%
+        );
+
+        --gradient-rainbow: linear-gradient(
+          120deg,
+          hsl(210, 100%, 60%),
+          hsl(190, 100%, 60%),
+          hsl(145, 70%, 55%),
+          hsl(45, 100%, 65%),
+          hsl(18, 90%, 65%),
+          hsl(270, 70%, 70%)
+        );
+
+        /* Bóng đổ */
+        --shadow-soft: 0 8px 30px hsla(210, 100%, 50%, 0.15);
+        --shadow-card: 0 16px 45px hsla(210, 100%, 50%, 0.18);
+        --shadow-glow: 0 0 40px hsla(210, 100%, 60%, 0.4);
+      }
+
+      /* ------------------ RESET & BODY ------------------ */
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Be Vietnam Pro", system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", sans-serif;
+        background-color: var(--background);
+        color: var(--foreground);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      img {
+        max-width: 100%;
+        display: block;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button {
+        font-family: inherit;
+      }
+
+      /* ------------------ LAYOUT CHUNG ------------------ */
+      .container {
+        width: 100%;
+        max-width: 1200px;
+        padding: 0 1.5rem;
+        margin: 0 auto;
+      }
+
+      main {
+        position: relative;
+        z-index: 1;
+      }
+
+      section {
+        scroll-margin-top: 96px;
+      }
+
+      /* ------------------ SCROLLBAR ------------------ */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+
+      ::-webkit-scrollbar-track {
+        background: var(--muted);
+      }
+
+      ::-webkit-scrollbar-thumb {
+        background: hsla(210, 100%, 50%, 0.35);
+        border-radius: 4px;
+      }
+
+      ::-webkit-scrollbar-thumb:hover {
+        background: hsla(210, 100%, 50%, 0.55);
+      }
+
+      ::selection {
+        background: hsla(210, 100%, 50%, 0.15);
+        color: var(--primary);
+      }
+
+      /* ------------------ ANIMATION KEYFRAMES ------------------ */
+      @keyframes float-soft {
+        0% {
+          transform: translateY(0px);
+        }
+        50% {
+          transform: translateY(-14px);
+        }
+        100% {
+          transform: translateY(0px);
+        }
+      }
+
+      @keyframes float-soft-alt {
+        0% {
+          transform: translateY(0px);
+        }
+        50% {
+          transform: translateY(14px);
+        }
+        100% {
+          transform: translateY(0px);
+        }
+      }
+
+      @keyframes pulse-soft {
+        0% {
+          transform: scale(1);
+          box-shadow: 0 0 0 0 hsla(210, 100%, 60%, 0.5);
+        }
+        70% {
+          transform: scale(1.05);
+          box-shadow: 0 0 0 16px hsla(210, 100%, 60%, 0);
+        }
+        100% {
+          transform: scale(1);
+          box-shadow: 0 0 0 0 hsla(210, 100%, 60%, 0);
+        }
+      }
+
+      @keyframes shimmer {
+        0% {
+          background-position: -200% 0;
+        }
+        100% {
+          background-position: 200% 0;
+        }
+      }
+
+      @keyframes gradient-shift {
+        0% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 0% 50%;
+        }
+      }
+
+      @keyframes spin {
+        from {
+          transform: rotate(0deg);
+        }
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      /* ------------------ LOADING OVERLAY ------------------ */
+      .loading-overlay {
+        position: fixed;
+        inset: 0;
+        background: radial-gradient(
+            circle at 10% 20%,
+            hsla(210, 100%, 85%, 0.9),
+            transparent 50%
+          ),
+          radial-gradient(
+            circle at 80% 80%,
+            hsla(170, 80%, 85%, 0.9),
+            transparent 55%
+          ),
+          var(--background);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        z-index: 999;
+        transition: opacity 0.5s ease, visibility 0.5s ease;
+      }
+
+      .loading-overlay.hidden {
+        opacity: 0;
+        visibility: hidden;
+      }
+
+      .loading-spinner {
+        width: 64px;
+        height: 64px;
+        border-radius: 999px;
+        border: 4px solid hsla(210, 100%, 60%, 0.2);
+        border-top-color: var(--primary);
+        animation: spin 1s linear infinite;
+        margin-bottom: 1.5rem;
+      }
+
+      .loading-logo {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        margin-bottom: 0.5rem;
+      }
+
+      .loading-logo-icon {
+        width: 36px;
+        height: 36px;
+        border-radius: 999px;
+        background: var(--gradient-hero);
+        box-shadow: var(--shadow-soft);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--primary-foreground);
+        font-weight: 800;
+        font-size: 1.2rem;
+      }
+
+      .loading-logo-text {
+        font-weight: 700;
+        font-size: 1.1rem;
+        color: var(--foreground);
+      }
+
+      .loading-slogan {
+        font-size: 0.95rem;
+        color: var(--muted-foreground);
+        text-align: center;
+        max-width: 360px;
+      }
+
+      /* ------------------ NAVBAR ------------------ */
+      .navbar {
+        position: fixed;
+        inset-inline: 0;
+        top: 0;
+        z-index: 50;
+        transition: background 0.3s ease, box-shadow 0.3s ease,
+          backdrop-filter 0.3s ease, transform 0.3s ease;
+      }
+
+      .navbar-inner {
+        height: 80px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .navbar.scrolled {
+        background-color: hsla(0, 0%, 100%, 0.92);
+        backdrop-filter: blur(18px);
+        box-shadow: 0 8px 24px hsla(210, 100%, 50%, 0.08);
+      }
+
+      .navbar-logo {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        cursor: pointer;
+      }
+
+      .navbar-logo-icon {
+        width: 40px;
+        height: 40px;
+        border-radius: 16px;
+        background: var(--gradient-hero);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--primary-foreground);
+        box-shadow: var(--shadow-soft);
+        font-weight: 800;
+        font-size: 1.2rem;
+      }
+
+      .navbar-logo-text {
+        font-weight: 700;
+        font-size: 1.05rem;
+        color: var(--foreground);
+      }
+
+      .navbar-links {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      .navbar-link {
+        padding: 0.45rem 0.9rem;
+        border-radius: 999px;
+        border: none;
+        background: transparent;
+        font-size: 0.9rem;
+        font-weight: 500;
+        color: var(--muted-foreground);
+        cursor: pointer;
+        transition: color 0.2s ease, background 0.2s ease, transform 0.1s ease;
+      }
+
+      .navbar-link:hover {
+        color: var(--primary);
+        background-color: hsla(210, 100%, 90%, 0.4);
+        transform: translateY(-1px);
+      }
+
+      /* ------------------ BUTTONS ------------------ */
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.45rem;
+        border-radius: 999px;
+        border: none;
+        cursor: pointer;
+        font-weight: 600;
+        font-size: 0.95rem;
+        padding: 0.75rem 1.6rem;
+        transition: transform 0.15s ease, box-shadow 0.15s ease,
+          background 0.15s ease, color 0.15s ease;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .btn-primary {
+        background: var(--gradient-hero);
+        color: var(--primary-foreground);
+        box-shadow: var(--shadow-soft);
+      }
+
+      .btn-primary:hover {
+        transform: translateY(-1px) scale(1.02);
+        box-shadow: var(--shadow-card);
+      }
+
+      .btn-outline {
+        background: transparent;
+        color: var(--primary);
+        border: 2px solid var(--primary);
+      }
+
+      .btn-outline:hover {
+        background: var(--primary);
+        color: var(--primary-foreground);
+      }
+
+      .btn-soft {
+        background-color: var(--pastel-green);
+        color: var(--pastel-green-foreground);
+        box-shadow: var(--shadow-soft);
+      }
+
+      .btn-soft:hover {
+        transform: translateY(-1px);
+        box-shadow: var(--shadow-card);
+      }
+
+      .btn-ghost {
+        background: transparent;
+        color: var(--foreground);
+      }
+
+      .btn-ghost:hover {
+        background-color: hsla(210, 20%, 95%, 0.9);
+      }
+
+      .btn-icon {
+        width: 44px;
+        height: 44px;
+        padding: 0;
+        border-radius: 999px;
+      }
+
+      .btn-ripple::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          circle,
+          hsla(0, 0%, 100%, 0.45) 10%,
+          transparent 10%
+        );
+        background-repeat: no-repeat;
+        background-position: center;
+        transform: scale(10);
+        opacity: 0;
+        transition: transform 0.45s, opacity 0.3s;
+      }
+
+      .btn-ripple:active::after {
+        transform: scale(0);
+        opacity: 1;
+        transition: 0s;
+      }
+
+      .btn-disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+      }
+
+      /* ------------------ NAV RESP ------------------ */
+      .navbar-actions {
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+      }
+
+      .navbar-menu-toggle {
+        display: none;
+      }
+
+      .navbar-menu-panel {
+        display: none;
+      }
+
+      @media (max-width: 900px) {
+        .navbar-links {
+          display: none;
+        }
+
+        .navbar-actions-desktop {
+          display: none;
+        }
+
+        .navbar-menu-toggle {
+          display: inline-flex;
+        }
+
+        .navbar-menu-panel {
+          display: block;
+          background-color: hsla(0, 0%, 100%, 0.96);
+          backdrop-filter: blur(16px);
+          box-shadow: 0 16px 40px hsla(210, 100%, 50%, 0.14);
+        }
+
+        .navbar-menu-inner {
+          padding: 0.75rem 1.5rem 1.25rem;
+          display: flex;
+          flex-direction: column;
+          gap: 0.35rem;
+        }
+
+        .navbar-menu-link {
+          width: 100%;
+          text-align: left;
+          padding: 0.65rem 0.9rem;
+          border-radius: 0.9rem;
+          border: none;
+          background: transparent;
+          font-size: 0.95rem;
+          font-weight: 500;
+          color: var(--foreground);
+          cursor: pointer;
+        }
+
+        .navbar-menu-link:hover {
+          background-color: var(--muted);
+        }
+
+        .navbar-menu-cta {
+          margin-top: 0.75rem;
+          display: flex;
+          flex-direction: column;
+          gap: 0.5rem;
+        }
+      }
+
+      /* ------------------ HERO SECTION ------------------ */
+      .hero {
+        min-height: 100vh;
+        padding: 120px 0 80px;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .hero-bg {
+        position: absolute;
+        inset: 0;
+        background:
+          radial-gradient(
+            circle at 10% 20%,
+            hsla(210, 100%, 90%, 0.9),
+            transparent 55%
+          ),
+          radial-gradient(
+            circle at 90% 15%,
+            hsla(270, 80%, 90%, 0.9),
+            transparent 55%
+          ),
+          radial-gradient(
+            circle at 70% 90%,
+            hsla(45, 100%, 90%, 0.9),
+            transparent 55%
+          );
+        opacity: 0.9;
+        pointer-events: none;
+      }
+
+      .hero-parallax-orb {
+        position: absolute;
+        border-radius: 999px;
+        filter: blur(32px);
+        opacity: 0.9;
+        mix-blend-mode: screen;
+      }
+
+      .hero-orb-1 {
+        width: 260px;
+        height: 260px;
+        background: hsla(210, 100%, 70%, 0.65);
+        top: 12%;
+        left: 8%;
+        animation: float-soft 7s ease-in-out infinite;
+      }
+
+      .hero-orb-2 {
+        width: 320px;
+        height: 320px;
+        background: hsla(170, 80%, 70%, 0.65);
+        top: 55%;
+        right: 4%;
+        animation: float-soft-alt 8s ease-in-out infinite;
+      }
+
+      .hero-orb-3 {
+        width: 280px;
+        height: 280px;
+        background: hsla(45, 100%, 70%, 0.65);
+        bottom: -4%;
+        left: 55%;
+        animation: float-soft 9s ease-in-out infinite;
+      }
+
+      .hero-gradient-strip {
+        position: absolute;
+        inset-inline: 0;
+        bottom: -40px;
+        height: 110px;
+        background-image: var(--gradient-rainbow);
+        background-size: 200% 200%;
+        opacity: 0.25;
+        filter: blur(18px);
+        animation: gradient-shift 10s ease-in-out infinite;
+      }
+
+      .hero-inner {
+        position: relative;
+        z-index: 2;
+        display: grid;
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+        gap: 3.5rem;
+        align-items: center;
+      }
+
+      @media (max-width: 900px) {
+        .hero-inner {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 2.5rem;
+        }
+      }
+
+      .hero-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        background-color: hsla(210, 100%, 95%, 0.9);
+        padding: 0.4rem 0.9rem;
+        border-radius: 999px;
+        border: 1px solid hsla(210, 100%, 80%, 0.7);
+        margin-bottom: 1.1rem;
+        font-size: 0.85rem;
+        color: var(--primary);
+        font-weight: 600;
+      }
+
+      .hero-badge-icon {
+        width: 20px;
+        height: 20px;
+        border-radius: 999px;
+        background: var(--gradient-hero);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--primary-foreground);
+        font-weight: 700;
+        font-size: 0.9rem;
+      }
+
+      .hero-title {
+        font-size: clamp(2.4rem, 4vw + 1rem, 4.4rem);
+        line-height: 1.1;
+        font-weight: 800;
+        margin: 0 0 0.8rem;
+      }
+
+      .hero-title-highlight {
+        background-image: var(--gradient-hero);
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+      }
+
+      .hero-subtitle {
+        font-size: 1.05rem;
+        color: var(--muted-foreground);
+        max-width: 520px;
+        margin-bottom: 1.5rem;
+      }
+
+      .hero-subtitle span {
+        color: var(--primary);
+        font-weight: 600;
+      }
+
+      .hero-cta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        align-items: center;
+        margin-bottom: 1.4rem;
+      }
+
+      .hero-pill-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.45rem;
+        font-size: 0.8rem;
+        color: var(--muted-foreground);
+      }
+
+      .hero-pill {
+        padding: 0.3rem 0.7rem;
+        border-radius: 999px;
+        background-color: var(--secondary);
+        color: var(--secondary-foreground);
+        border: 1px dashed hsla(45, 100%, 70%, 0.8);
+      }
+
+      .hero-right-card {
+        position: relative;
+        border-radius: var(--radius-2xl);
+        background: var(--gradient-card);
+        box-shadow: var(--shadow-card);
+        padding: 1.4rem;
+        overflow: hidden;
+      }
+
+      .hero-right-bg-pattern {
+        position: absolute;
+        inset: 0;
+        background-image: radial-gradient(
+            circle at 10px 10px,
+            hsla(210, 100%, 70%, 0.18) 2px,
+            transparent 2px
+          ),
+          radial-gradient(
+            circle at 32px 34px,
+            hsla(270, 70%, 75%, 0.22) 2px,
+            transparent 2px
+          );
+        background-size: 46px 46px;
+        opacity: 0.35;
+      }
+
+      .hero-right-inner {
+        position: relative;
+        display: grid;
+        grid-template-rows: auto auto;
+        gap: 0.9rem;
+      }
+
+      .hero-image-main-wrapper {
+        border-radius: 1.6rem;
+        overflow: hidden;
+        position: relative;
+      }
+
+      .hero-image-main {
+        width: 100%;
+        height: 0;
+        padding-bottom: 70%;
+        background-image: url("anh2.jpg");
+        background-size: cover;
+        background-position: center;
+        transform-origin: center;
+        transition: transform 0.5s ease;
+      }
+
+      .hero-image-main-wrapper:hover .hero-image-main {
+        transform: scale(1.04);
+      }
+
+      .hero-image-tag {
+        position: absolute;
+        inset: auto auto 12px 14px;
+        background-color: hsla(0, 0%, 100%, 0.95);
+        padding: 0.35rem 0.8rem;
+        border-radius: 999px;
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: var(--primary);
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+      }
+
+      .hero-image-tag-dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 999px;
+        background: var(--gradient-hero);
+      }
+
+      .hero-stats-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+      }
+
+      .hero-stat-card {
+        flex: 1 1 120px;
+        min-width: 0;
+        border-radius: 1.1rem;
+        padding: 0.65rem 0.9rem;
+        background: hsla(210, 100%, 96%, 0.9);
+        display: flex;
+        flex-direction: column;
+        gap: 0.1rem;
+      }
+
+      .hero-stat-label {
+        font-size: 0.7rem;
+        color: var(--muted-foreground);
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+      }
+
+      .hero-stat-value {
+        font-weight: 700;
+        font-size: 1.1rem;
+      }
+
+      .hero-mini-avatars {
+        display: flex;
+        align-items: center;
+      }
+
+      .hero-mini-avatar {
+        width: 26px;
+        height: 26px;
+        border-radius: 999px;
+        border: 2px solid white;
+        background-size: cover;
+        background-position: center;
+        margin-left: -8px;
+      }
+
+      .hero-mini-avatar:first-child {
+        margin-left: 0;
+      }
+
+      .hero-mini-text {
+        font-size: 0.75rem;
+        color: var(--muted-foreground);
+        margin-left: 0.25rem;
+      }
+
+      .hero-scroll-indicator {
+        position: absolute;
+        left: 50%;
+        bottom: 16px;
+        transform: translateX(-50%);
+        display: inline-flex;
+        flex-direction: column;
+        align-items: center;
+        font-size: 0.8rem;
+        color: var(--muted-foreground);
+        cursor: pointer;
+      }
+
+      .hero-scroll-mouse {
+        margin-top: 0.25rem;
+        width: 22px;
+        height: 34px;
+        border-radius: 12px;
+        border: 2px solid hsla(210, 20%, 60%, 0.9);
+        position: relative;
+      }
+
+      .hero-scroll-dot {
+        position: absolute;
+        left: 50%;
+        top: 6px;
+        width: 4px;
+        height: 8px;
+        margin-left: -2px;
+        border-radius: 999px;
+        background-color: hsla(210, 20%, 60%, 0.9);
+        animation: float-soft-alt 1.6s ease-in-out infinite;
+      }
+
+      /* ------------------ SECTION HEADER ------------------ */
+      .section {
+        padding: 80px 0;
+      }
+
+      .section-header {
+        text-align: center;
+        max-width: 720px;
+        margin: 0 auto 2.5rem;
+      }
+
+      .section-kicker {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        padding: 0.35rem 0.8rem;
+        border-radius: 999px;
+        font-size: 0.8rem;
+        font-weight: 600;
+      }
+
+      .section-kicker-dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 999px;
+      }
+
+      .section-title {
+        font-size: 2rem;
+        margin: 0.6rem 0 0.4rem;
+        font-weight: 800;
+      }
+
+      .section-title span {
+        background-image: var(--gradient-hero);
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+      }
+
+      .section-subtitle {
+        font-size: 0.98rem;
+        color: var(--muted-foreground);
+      }
+
+      @media (max-width: 600px) {
+        .section-title {
+          font-size: 1.5rem;
+        }
+      }
+
+      /* ------------------ THỰC TRẠNG (STATISTICS) ------------------ */
+      .section--muted {
+        background: linear-gradient(
+          180deg,
+          hsla(210, 20%, 98%, 1),
+          hsla(210, 20%, 96%, 1)
+        );
+      }
+
+      .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 1.25rem;
+      }
+
+      @media (max-width: 900px) {
+        .stats-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 600px) {
+        .stats-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+      }
+
+      .card {
+        border-radius: 1.4rem;
+        padding: 1.1rem 1.15rem;
+        background: var(--card);
+        box-shadow: var(--shadow-soft);
+        border: 1px solid hsla(210, 30%, 90%, 0.8);
+        display: flex;
+        flex-direction: column;
+        gap: 0.35rem;
+      }
+
+      .card--primary {
+        background: linear-gradient(
+          135deg,
+          hsla(210, 100%, 96%, 1),
+          hsla(190, 100%, 96%, 1)
+        );
+        border-color: hsla(210, 100%, 80%, 0.7);
+      }
+
+      .card--coral {
+        background: linear-gradient(
+          135deg,
+          hsla(15, 100%, 95%, 1),
+          hsla(18, 90%, 92%, 1)
+        );
+        border-color: hsla(18, 90%, 80%, 0.7);
+      }
+
+      .card--soft-orange {
+        background: linear-gradient(
+          135deg,
+          hsla(30, 100%, 96%, 1),
+          hsla(40, 100%, 94%, 1)
+        );
+        border-color: hsla(30, 100%, 80%, 0.7);
+      }
+
+      .card--purple {
+        background: linear-gradient(
+          135deg,
+          hsla(270, 80%, 96%, 1),
+          hsla(280, 80%, 95%, 1)
+        );
+        border-color: hsla(270, 80%, 80%, 0.7);
+      }
+
+      .card-icon {
+        width: 32px;
+        height: 32px;
+        border-radius: 999px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 0.2rem;
+        font-size: 1.1rem;
+      }
+
+      .card-icon--primary {
+        background: hsla(210, 100%, 90%, 1);
+        color: var(--primary);
+      }
+
+      .card-icon--coral {
+        background: hsla(15, 100%, 90%, 1);
+        color: var(--coral-foreground);
+      }
+
+      .card-icon--soft-orange {
+        background: hsla(30, 100%, 90%, 1);
+        color: var(--soft-orange-foreground);
+      }
+
+      .card-icon--purple {
+        background: hsla(270, 80%, 92%, 1);
+        color: var(--light-purple-foreground);
+      }
+
+      .stat-value {
+        font-size: 1.8rem;
+        font-weight: 800;
+        margin-top: 0.1rem;
+      }
+
+      .stat-label {
+        font-size: 0.9rem;
+        font-weight: 600;
+      }
+
+      .stat-desc {
+        font-size: 0.8rem;
+        color: var(--muted-foreground);
+      }
+
+      .stats-infographic {
+        margin-top: 2.2rem;
+        border-radius: 1.8rem;
+        padding: 1.4rem 1.5rem;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 260px);
+        gap: 1.4rem;
+        position: relative;
+        background: radial-gradient(
+            circle at 10% 10%,
+            hsla(210, 100%, 90%, 0.8),
+            transparent 55%
+          ),
+          radial-gradient(
+            circle at 90% 80%,
+            hsla(170, 80%, 90%, 0.8),
+            transparent 55%
+          ),
+          linear-gradient(
+            135deg,
+            hsla(0, 0%, 100%, 0.96),
+            hsla(210, 20%, 98%, 1)
+          );
+      }
+
+      @media (max-width: 800px) {
+        .stats-infographic {
+          grid-template-columns: minmax(0, 1fr);
+        }
+      }
+
+      .stats-infographic-visual {
+        border-radius: 1.5rem;
+        overflow: hidden;
+        position: relative;
+        min-height: 190px;
+        background-image: url("anh8.png");
+        background-size: cover;
+        background-position: center;
+      }
+
+      .stats-infographic-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          135deg,
+          hsla(210, 100%, 15%, 0.65),
+          hsla(190, 100%, 20%, 0.55)
+        );
+      }
+
+      .stats-infographic-caption {
+        position: absolute;
+        inset: auto 14px 14px 14px;
+        color: white;
+        font-size: 0.87rem;
+      }
+
+      .stats-infographic-caption strong {
+        font-weight: 700;
+      }
+
+      .stats-infographic-content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 0.65rem;
+      }
+
+      .badge-inline {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+        padding: 0.2rem 0.6rem;
+        border-radius: 999px;
+        background-color: hsla(210, 100%, 95%, 0.9);
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: var(--primary);
+        width: fit-content;
+      }
+
+      .progress-pills {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.75rem;
+        margin-top: 0.4rem;
+      }
+
+      @media (max-width: 600px) {
+        .progress-pills {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      .progress-pill {
+        border-radius: 1rem;
+        padding: 0.4rem 0.6rem;
+        background-color: var(--secondary);
+        color: var(--secondary-foreground);
+        font-size: 0.8rem;
+      }
+
+      /* ------------------ KIỂU BẠO LỰC (CARDS) ------------------ */
+      .types-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1.25rem;
+      }
+
+      @media (max-width: 900px) {
+        .types-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 650px) {
+        .types-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+      }
+
+      .type-card {
+        position: relative;
+        overflow: hidden;
+        border-radius: 1.5rem;
+        padding: 1.2rem 1.1rem 1.1rem;
+        background: linear-gradient(
+          135deg,
+          hsla(0, 0%, 100%, 1),
+          hsla(210, 20%, 97%, 1)
+        );
+        border: 1px solid hsla(210, 30%, 90%, 0.8);
+        box-shadow: var(--shadow-soft);
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+
+      .type-card::before {
+        content: "";
+        position: absolute;
+        inset: -40%;
+        background-image: conic-gradient(
+          from 180deg,
+          hsla(210, 100%, 60%, 0.2),
+          hsla(145, 70%, 55%, 0.16),
+          hsla(45, 100%, 65%, 0.16),
+          hsla(270, 70%, 70%, 0.16),
+          hsla(210, 100%, 60%, 0.2)
+        );
+        opacity: 0;
+        transition: opacity 0.4s ease;
+        z-index: 0;
+      }
+
+      .type-card:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow-card);
+      }
+
+      .type-card:hover::before {
+        opacity: 0.28;
+      }
+
+      .type-card-inner {
+        position: relative;
+        z-index: 1;
+      }
+
+      .type-icon {
+        width: 40px;
+        height: 40px;
+        border-radius: 1.1rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 0.8rem;
+        font-size: 1.4rem;
+      }
+
+      .type-icon--physical {
+        background-color: hsla(15, 90%, 90%, 1);
+        color: var(--coral-foreground);
+      }
+
+      .type-icon--mental {
+        background-color: hsla(270, 80%, 92%, 1);
+        color: var(--light-purple-foreground);
+      }
+
+      .type-icon--cyber {
+        background-color: hsla(210, 100%, 90%, 1);
+        color: var(--primary);
+      }
+
+      .type-icon--sexual {
+        background-color: hsla(30, 100%, 90%, 1);
+        color: var(--soft-orange-foreground);
+      }
+
+      .type-icon--financial {
+        background-color: hsla(140, 50%, 88%, 1);
+        color: var(--pastel-green-foreground);
+      }
+
+      .type-icon--emotional {
+        background-color: hsla(280, 80%, 92%, 1);
+        color: var(--light-purple-foreground);
+      }
+
+      .type-title {
+        font-size: 1.05rem;
+        font-weight: 700;
+        margin-bottom: 0.25rem;
+      }
+
+      .type-desc {
+        font-size: 0.9rem;
+        color: var(--muted-foreground);
+        margin-bottom: 0.6rem;
+      }
+
+      .type-examples-title {
+        font-size: 0.83rem;
+        font-weight: 600;
+        margin-bottom: 0.2rem;
+      }
+
+      .type-examples-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        font-size: 0.82rem;
+        color: var(--muted-foreground);
+      }
+
+      .type-examples-list li {
+        display: flex;
+        align-items: center;
+        gap: 0.35rem;
+        margin-bottom: 0.1rem;
+      }
+
+      .type-bullet {
+        width: 7px;
+        height: 7px;
+        border-radius: 999px;
+      }
+
+      /* ------------------ PHÒNG TRÁNH (TIMELINE) ------------------ */
+      .timeline {
+        max-width: 900px;
+        margin: 0 auto;
+        position: relative;
+        padding-left: 1.5rem;
+      }
+
+      @media (min-width: 900px) {
+        .timeline {
+          padding-left: 0;
+        }
+      }
+
+      .timeline-line {
+        position: absolute;
+        left: 18px;
+        top: 0;
+        bottom: 0;
+        width: 3px;
+        border-radius: 999px;
+        background: linear-gradient(
+          180deg,
+          var(--primary),
+          var(--pastel-green-foreground),
+          var(--soft-orange-foreground),
+          var(--light-purple-foreground)
+        );
+      }
+
+      @media (min-width: 900px) {
+        .timeline-line {
+          left: 50%;
+          transform: translateX(-50%);
+        }
+      }
+
+      .timeline-step {
+        position: relative;
+        margin-bottom: 2rem;
+        display: grid;
+        gap: 1rem;
+      }
+
+      @media (min-width: 900px) {
+        .timeline-step {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      .timeline-badge {
+        position: absolute;
+        left: -2px;
+        top: 0;
+        transform: translate(-50%, 0);
+        width: 30px;
+        height: 30px;
+        border-radius: 999px;
+        background: var(--primary);
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.9rem;
+        font-weight: 700;
+        box-shadow: var(--shadow-soft);
+      }
+
+      @media (min-width: 900px) {
+        .timeline-badge {
+          left: 50%;
+        }
+      }
+
+      .timeline-card {
+        border-radius: 1.4rem;
+        padding: 1rem 1.1rem;
+        background: var(--card);
+        box-shadow: var(--shadow-soft);
+        border: 1px solid hsla(210, 30%, 90%, 0.9);
+      }
+
+      .timeline-card--left {
+        margin-left: 3rem;
+      }
+
+      .timeline-card--right {
+        margin-left: 3rem;
+      }
+
+      @media (min-width: 900px) {
+        .timeline-card--left {
+          grid-column: 1;
+          margin-left: 0;
+          text-align: right;
+        }
+
+        .timeline-card--right {
+          grid-column: 2;
+          margin-left: 0;
+        }
+      }
+
+      .timeline-card-icon {
+        width: 34px;
+        height: 34px;
+        border-radius: 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 0.5rem;
+        font-size: 1.2rem;
+      }
+
+      .timeline-title {
+        font-size: 1rem;
+        font-weight: 700;
+        margin-bottom: 0.3rem;
+      }
+
+      .timeline-desc {
+        font-size: 0.9rem;
+        color: var(--muted-foreground);
+        margin-bottom: 0.55rem;
+      }
+
+      .timeline-tip-row {
+        display: flex;
+        gap: 0.4rem;
+        align-items: flex-start;
+        font-size: 0.83rem;
+        color: var(--foreground);
+        margin-bottom: 0.15rem;
+      }
+
+      .timeline-tip-icon {
+        margin-top: 0.15rem;
+        font-size: 0.9rem;
+      }
+
+      .prevention-banner {
+        margin-top: 2.2rem;
+        border-radius: 1.4rem;
+        padding: 0.9rem 1rem;
+        background: var(--secondary);
+        color: var(--secondary-foreground);
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-size: 0.9rem;
+        box-shadow: var(--shadow-soft);
+      }
+
+      /* ------------------ FORM BÁO CÁO ------------------ */
+      .report-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+        gap: 1.75rem;
+      }
+
+      @media (max-width: 900px) {
+        .report-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+      }
+
+      .contact-card {
+        border-radius: 1.5rem;
+        padding: 1.15rem 1.1rem;
+        background: linear-gradient(
+          135deg,
+          hsla(210, 100%, 97%, 1),
+          hsla(145, 70%, 95%, 1)
+        );
+        box-shadow: var(--shadow-soft);
+      }
+
+      .contact-item {
+        border-radius: 1.2rem;
+        padding: 0.8rem 0.9rem;
+        background-color: hsla(0, 0%, 100%, 0.9);
+        display: flex;
+        gap: 0.6rem;
+        margin-bottom: 0.5rem;
+      }
+
+      .contact-icon {
+        width: 32px;
+        height: 32px;
+        border-radius: 999px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1rem;
+      }
+
+      .contact-label {
+        font-size: 0.8rem;
+        color: var(--muted-foreground);
+      }
+
+      .contact-value {
+        font-size: 0.95rem;
+        font-weight: 700;
+      }
+
+      .contact-desc {
+        font-size: 0.8rem;
+        color: var(--muted-foreground);
+      }
+
+      .emergency-card {
+        border-radius: 1.4rem;
+        padding: 1.1rem;
+        background: var(--gradient-hero);
+        color: white;
+        margin-top: 0.9rem;
+      }
+
+      .emergency-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-top: 0.6rem;
+      }
+
+      .emergency-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.3rem;
+        padding: 0.35rem 0.8rem;
+        border-radius: 999px;
+        background-color: hsla(0, 0%, 100%, 0.22);
+        color: white;
+        font-size: 0.85rem;
+      }
+
+      .form-card {
+        border-radius: 1.6rem;
+        padding: 1.3rem 1.2rem;
+        background: linear-gradient(
+          135deg,
+          hsla(0, 0%, 100%, 1),
+          hsla(210, 20%, 98%, 1)
+        );
+        box-shadow: var(--shadow-card);
+        border: 1px solid hsla(210, 30%, 90%, 0.85);
+      }
+
+      .form-row {
+        margin-bottom: 0.75rem;
+      }
+
+      .form-label {
+        display: block;
+        font-size: 0.85rem;
+        font-weight: 600;
+        margin-bottom: 0.3rem;
+      }
+
+      .form-input,
+      .form-textarea {
+        width: 100%;
+        border-radius: 0.9rem;
+        border: 1px solid var(--input);
+        padding: 0.6rem 0.8rem;
+        font-size: 0.9rem;
+        font-family: inherit;
+        background-color: white;
+        transition: border-color 0.18s ease, box-shadow 0.18s ease,
+          background-color 0.18s ease;
+      }
+
+      .form-input:focus,
+      .form-textarea:focus {
+        outline: none;
+        border-color: var(--primary);
+        box-shadow: 0 0 0 1px hsla(210, 100%, 50%, 0.7), var(--shadow-soft);
+        background-color: hsl(210, 100%, 99%);
+      }
+
+      .form-textarea {
+        min-height: 130px;
+        resize: vertical;
+      }
+
+      .form-row-inline {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.7rem;
+      }
+
+      @media (max-width: 600px) {
+        .form-row-inline {
+          grid-template-columns: minmax(0, 1fr);
+        }
+      }
+
+      .upload-dropzone {
+        border-radius: 1rem;
+        border: 1.5px dashed var(--border);
+        padding: 0.85rem 0.9rem;
+        text-align: center;
+        font-size: 0.83rem;
+        background: linear-gradient(
+          135deg,
+          hsla(210, 20%, 98%, 1),
+          hsla(210, 20%, 96%, 1)
+        );
+        color: var(--muted-foreground);
+      }
+
+      .upload-dropzone span {
+        font-weight: 600;
+        color: var(--primary);
+      }
+
+      .form-hint {
+        font-size: 0.78rem;
+        background-color: var(--muted);
+        border-radius: 0.8rem;
+        padding: 0.45rem 0.6rem;
+        display: flex;
+        gap: 0.4rem;
+        margin-top: 0.5rem;
+        color: var(--muted-foreground);
+      }
+
+      .form-hint-icon {
+        color: var(--pastel-green-foreground);
+        margin-top: 0.05rem;
+      }
+
+      /* ------------------ VIDEO & TÀI LIỆU ------------------ */
+      .resources-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+        gap: 1.5rem;
+      }
+
+      @media (max-width: 900px) {
+        .resources-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+      }
+
+      .video-player-card {
+        border-radius: 1.6rem;
+        padding: 1rem;
+        background: radial-gradient(
+            circle at 0 0,
+            hsla(210, 100%, 90%, 0.85),
+            transparent 55%
+          ),
+          radial-gradient(
+            circle at 100% 100%,
+            hsla(170, 80%, 85%, 0.85),
+            transparent 55%
+          ),
+          linear-gradient(
+            135deg,
+            hsla(0, 0%, 100%, 1),
+            hsla(210, 20%, 97%, 1)
+          );
+        box-shadow: var(--shadow-card);
+      }
+
+      .video-frame {
+        position: relative;
+        border-radius: 1.4rem;
+        overflow: hidden;
+        box-shadow: var(--shadow-soft);
+        margin-bottom: 0.6rem;
+      }
+
+      .video-iframe {
+        width: 100%;
+        height: 0;
+        padding-bottom: 56.25%;
+        border: none;
+      }
+
+      .video-iframe iframe {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        border: none;
+      }
+
+      .video-info-title {
+        font-weight: 700;
+        margin-bottom: 0.2rem;
+      }
+
+      .video-info-desc {
+        font-size: 0.88rem;
+        color: var(--muted-foreground);
+      }
+
+      .video-thumbs-row {
+        display: flex;
+        gap: 0.65rem;
+        margin-top: 0.75rem;
+        overflow-x: auto;
+        padding-bottom: 0.4rem;
+      }
+
+      .video-thumb {
+        min-width: 150px;
+        max-width: 170px;
+        border-radius: 0.9rem;
+        overflow: hidden;
+        border: 2px solid transparent;
+        cursor: pointer;
+        flex-shrink: 0;
+      }
+
+      .video-thumb--active {
+        border-color: var(--primary);
+        box-shadow: var(--shadow-soft);
+      }
+
+      .video-thumb-img {
+        position: relative;
+        width: 100%;
+        height: 0;
+        padding-bottom: 60%;
+        overflow: hidden;
+      }
+
+      .video-thumb-img img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .video-thumb-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          to bottom,
+          hsla(0, 0%, 0%, 0.05),
+          hsla(0, 0%, 0%, 0.35)
+        );
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 1.6rem;
+      }
+
+      .video-thumb-caption {
+        font-size: 0.78rem;
+        padding: 0.35rem 0.4rem 0.4rem;
+        color: var(--muted-foreground);
+        background-color: white;
+      }
+
+      .documents-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.85rem;
+      }
+
+      @media (max-width: 600px) {
+        .documents-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+      }
+
+      .doc-card {
+        border-radius: 1.1rem;
+        padding: 0.7rem 0.75rem;
+        background: var(--card);
+        border: 1px solid hsla(210, 30%, 90%, 0.8);
+        box-shadow: var(--shadow-soft);
+        font-size: 0.85rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.15rem;
+      }
+
+      .doc-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.25rem;
+        padding: 0.1rem 0.5rem;
+        border-radius: 999px;
+        font-size: 0.72rem;
+        margin-top: 0.15rem;
+      }
+
+      .doc-pill--primary {
+        background-color: hsla(210, 100%, 90%, 1);
+        color: var(--primary);
+      }
+
+      .doc-pill--green {
+        background-color: hsla(140, 50%, 88%, 1);
+        color: var(--pastel-green-foreground);
+      }
+
+      .doc-pill--orange {
+        background-color: hsla(30, 100%, 90%, 1);
+        color: var(--soft-orange-foreground);
+      }
+
+      .doc-pill--purple {
+        background-color: hsla(270, 80%, 92%, 1);
+        color: var(--light-purple-foreground);
+      }
+
+      .resources-banner {
+        margin-top: 1.4rem;
+        border-radius: 1.4rem;
+        padding: 1rem 1.1rem;
+        background: linear-gradient(
+          135deg,
+          hsla(210, 100%, 50%, 1),
+          hsla(170, 80%, 50%, 1)
+        );
+        color: white;
+        display: flex;
+        justify-content: space-between;
+        gap: 0.75rem;
+        align-items: center;
+      }
+
+      @media (max-width: 700px) {
+        .resources-banner {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+      }
+
+      /* ------------------ FOOTER ------------------ */
+      footer {
+        margin-top: 40px;
+        background: radial-gradient(
+            circle at 0 0,
+            hsla(210, 100%, 86%, 1),
+            transparent 60%
+          ),
+          radial-gradient(
+            circle at 100% 100%,
+            hsla(270, 80%, 88%, 1),
+            transparent 60%
+          ),
+          hsl(220, 30%, 12%);
+        color: white;
+      }
+
+      .footer-top {
+        padding: 2.2rem 0 1.6rem;
+        border-bottom: 1px solid hsla(0, 0%, 100%, 0.08);
+      }
+
+      .footer-banner {
+        text-align: center;
+        max-width: 700px;
+        margin: 0 auto 1.4rem;
+      }
+
+      .footer-banner-title {
+        font-size: 1.5rem;
+        font-weight: 800;
+        margin-bottom: 0.55rem;
+      }
+
+      .footer-banner-desc {
+        font-size: 0.9rem;
+        color: hsla(0, 0%, 100%, 0.82);
+      }
+
+      .footer-main {
+        padding: 1.8rem 0 1.4rem;
+      }
+
+      .footer-grid {
+        display: grid;
+        grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+        gap: 1.5rem;
+        align-items: flex-start;
+      }
+
+      @media (max-width: 900px) {
+        .footer-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 700px) {
+        .footer-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+      }
+
+      .footer-logo {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        margin-bottom: 0.7rem;
+      }
+
+      .footer-logo-icon {
+        width: 34px;
+        height: 34px;
+        border-radius: 1rem;
+        background: var(--gradient-hero);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 800;
+        font-size: 1rem;
+      }
+
+      .footer-logo-text {
+        font-weight: 700;
+        font-size: 1rem;
+      }
+
+      .footer-text {
+        font-size: 0.85rem;
+        color: hsla(0, 0%, 100%, 0.78);
+      }
+
+      .footer-heading {
+        font-size: 0.95rem;
+        font-weight: 700;
+        margin-bottom: 0.6rem;
+      }
+
+      .footer-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        font-size: 0.82rem;
+      }
+
+      .footer-list li {
+        margin-bottom: 0.25rem;
+      }
+
+      .footer-link {
+        color: hsla(0, 0%, 100%, 0.78);
+        cursor: pointer;
+      }
+
+      .footer-link:hover {
+        color: white;
+      }
+
+      .footer-contact-item {
+        display: flex;
+        gap: 0.5rem;
+        margin-bottom: 0.5rem;
+        font-size: 0.85rem;
+      }
+
+      .footer-contact-label {
+        font-weight: 600;
+      }
+
+      .footer-socials {
+        display: flex;
+        gap: 0.4rem;
+        margin-top: 0.7rem;
+      }
+
+      .footer-social-btn {
+        width: 32px;
+        height: 32px;
+        border-radius: 999px;
+        background-color: hsla(0, 0%, 100%, 0.12);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.85rem;
+      }
+
+      .footer-bottom {
+        padding: 0.85rem 0 1.1rem;
+        font-size: 0.78rem;
+        color: hsla(0, 0%, 100%, 0.75);
+        display: flex;
+        justify-content: space-between;
+        gap: 0.75rem;
+        flex-wrap: wrap;
+      }
+
+      /* ------------------ ANIMATE ON SCROLL ------------------ */
+      .animate-on-scroll {
+        opacity: 0;
+        transform: translateY(24px);
+        transition: opacity 0.6s ease, transform 0.6s ease;
+      }
+
+      .animate-on-scroll.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- ================== LOADING ================== -->
+    <div
+      id="loading"
+      class="loading-overlay"
+    >
+      <div class="loading-spinner"></div>
+      <div class="loading-logo">
+        <div class="loading-logo-icon">A</div>
+        <div class="loading-logo-text">An Toàn Học Đường</div>
+      </div>
+      <p class="loading-slogan">
+        Hãy nói không với bạo lực học đường! Mỗi học sinh là một người hùng
+        khi biết lên tiếng.
+      </p>
+    </div>
+
+    <!-- ================== NAVBAR ================== -->
+    <header id="site-header">
+      <nav
+        id="navbar"
+        class="navbar"
+      >
+        <div class="container">
+          <div class="navbar-inner">
+            <!-- Logo -->
+            <div
+              class="navbar-logo"
+              data-scroll-target="#home"
+            >
+              <div class="navbar-logo-icon">🛡</div>
+              <div class="navbar-logo-text">AN TOÀN HỌC ĐƯỜNG </div>
+            </div>
+
+            <!-- Links -->
+            <div class="navbar-links">
+              <button
+                class="navbar-link"
+                data-scroll-target="#home"
+              >
+                Trang chủ
+              </button>
+              <button
+                class="navbar-link"
+                data-scroll-target="#statistics"
+              >
+                Thực trạng
+              </button>
+              <button
+                class="navbar-link"
+                data-scroll-target="#types"
+              >
+                Các loại bạo lực
+              </button>
+              <button
+                class="navbar-link"
+                data-scroll-target="#prevention"
+              >
+                Phòng tránh
+              </button>
+              <button
+                class="navbar-link"
+                data-scroll-target="#report"
+              >
+                Báo cáo
+              </button>
+              <button
+                class="navbar-link"
+                data-scroll-target="#resources"
+              >
+                Video & Tài liệu
+              </button>
+            </div>
+
+            <!-- Actions -->
+
+              <!-- Mobile Toggle -->
+              <button
+                id="menu-toggle"
+                class="btn btn-ghost btn-icon navbar-menu-toggle"
+                aria-label="Mở menu"
+              >
+                ☰
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mobile panel -->
+        <div
+          id="mobile-menu"
+          class="navbar-menu-panel"
+          style="display: none"
+        >
+          <div class="navbar-menu-inner">
+            <button
+              class="navbar-menu-link"
+              data-scroll-target="#home"
+            >
+              Trang chủ
+            </button>
+            <button
+              class="navbar-menu-link"
+              data-scroll-target="#statistics"
+            >
+              Thực trạng
+            </button>
+            <button
+              class="navbar-menu-link"
+              data-scroll-target="#types"
+            >
+              Các loại bạo lực
+            </button>
+            <button
+              class="navbar-menu-link"
+              data-scroll-target="#prevention"
+            >
+              Cách phòng tránh
+            </button>
+            <button
+              class="navbar-menu-link"
+              data-scroll-target="#report"
+            >
+              Báo cáo & Hỗ trợ
+            </button>
+            <button
+              class="navbar-menu-link"
+              data-scroll-target="#resources"
+            >
+              Video & Tài liệu
+            </button>
+
+            <div class="navbar-menu-cta">
+              <button
+                class="btn btn-outline btn-ripple"
+                data-scroll-target="#report"
+              >
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- ================== MAIN ================== -->
+    <main>
+      <!-- ========== HERO / BANNER ========== -->
+      <section
+        id="home"
+        class="hero"
+      >
+        <div class="hero-bg"></div>
+        <div class="hero-parallax-orb hero-orb-1"></div>
+        <div class="hero-parallax-orb hero-orb-2"></div>
+        <div class="hero-parallax-orb hero-orb-3"></div>
+        <div class="hero-gradient-strip"></div>
+
+        <div class="container">
+          <div class="hero-inner animate-on-scroll">
+            <!-- Left text -->
+            <div>
+              <div class="hero-badge">
+                <div class="hero-badge-icon">🛡</div>
+                <span>Chương trình tuyên truyền phòng, chống bạo lực học đường</span>
+              </div>
+
+              <h1 class="hero-title">
+                Hãy nói
+                <span class="hero-title-highlight">KHÔNG</span>
+                <br />
+                với bạo lực học đường!
+              </h1>
+
+              <p class="hero-subtitle">
+                Chung tay xây dựng môi trường học đường
+                <strong>an toàn – thân thiện – văn minh</strong>.
+                <br />
+                <span>Mỗi học sinh là một người hùng khi biết lên tiếng!</span>
+              </p>
+
+              <div class="hero-cta-row">
+                <button
+                  class="btn btn-primary btn-ripple"
+                  data-scroll-target="#statistics"
+                >
+                  📊
+                  <span>Tìm hiểu ngay</span>
+                </button>
+                <button
+                  class="btn btn-outline btn-ripple"
+                  data-scroll-target="#report"
+                >
+                  🚨
+                  <span>Báo cáo ngay</span>
+                </button>
+                <button
+                  class="btn btn-soft btn-ripple"
+                  data-scroll-target="#prevention"
+                >
+                  🤝
+                  <span>Hỗ trợ trường học</span>
+                </button>
+              </div>
+
+              <div class="hero-pill-row">
+                <div class="hero-pill">✨ Infographic trực quan</div>
+                <div class="hero-pill">🎥 Video tuyên truyền sinh động</div>
+                <div class="hero-pill">📩 Form báo cáo bảo mật</div>
+              </div>
+            </div>
+
+            <!-- Right image / card -->
+            <div class="hero-right-card">
+              <div class="hero-right-bg-pattern"></div>
+              <div class="hero-right-inner">
+                <div class="hero-image-main-wrapper">
+                  <div class="hero-image-main"></div>
+                  <div class="hero-image-tag">
+                    <span class="hero-image-tag-dot"></span>
+                    <span>Môi trường an toàn cho mọi học sinh</span>
+                  </div>
+                </div>
+
+                <div class="hero-stats-row">
+                  <div class="hero-stat-card">
+                    <div class="hero-stat-label">Trường tham gia</div>
+                    <div class="hero-stat-value">2.300+</div>
+                    <div class="hero-mini-text">Trên toàn quốc</div>
+                  </div>
+
+                  <div class="hero-stat-card">
+                    <div class="hero-stat-label">Học sinh được bảo vệ</div>
+                    <div class="hero-stat-value">1,2M+</div>
+                    <div class="hero-mini-text">Tăng lên mỗi ngày</div>
+                  </div>
+
+                  <div class="hero-stat-card">
+                    <div class="hero-stat-label">Cộng đồng nói KHÔNG</div>
+                    <div class="hero-mini-avatars">
+                      <div
+                        class="hero-mini-avatar"
+                        style="
+                          background-image: url('anh1.jpg');
+                        "
+                      ></div>
+                      <div
+                        class="hero-mini-avatar"
+                        style="
+                          background-image: url('anh3.jpg');
+                        "
+                      ></div>
+                      <div
+                        class="hero-mini-avatar"
+                        style="
+                          background-image: url('anh8.png');
+                        "
+                      ></div>
+                    </div>
+                    <div class="hero-mini-text">Cùng lan tỏa yêu thương 💙</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Scroll indicator -->
+          <div
+            class="hero-scroll-indicator"
+            data-scroll-target="#statistics"
+          >
+            <span>Cuộn xuống để khám phá</span>
+            <div class="hero-scroll-mouse">
+              <div class="hero-scroll-dot"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== SECTION 1: THỰC TRẠNG ========== -->
+      <section
+        id="statistics"
+        class="section section--muted"
+      >
+        <div class="container">
+          <div class="section-header animate-on-scroll">
+            <div
+              class="section-kicker"
+              style="
+                background-color: hsla(15, 90%, 90%, 1);
+                color: var(--coral-foreground);
+              "
+            >
+              <span
+                class="section-kicker-dot"
+                style="background-color: var(--coral)"
+              ></span>
+              <span>Thực trạng đáng lo ngại</span>
+            </div>
+            <h2 class="section-title">
+              Bạo lực học đường – <span>những con số biết nói</span>
+            </h2>
+            <p class="section-subtitle">
+              Số liệu minh họa (mang tính tham khảo) giúp chúng ta nhìn rõ hơn
+              mức độ nghiêm trọng của bạo lực học đường và lý do cần hành động
+              ngay hôm nay.
+            </p>
+          </div>
+
+          <div class="stats-grid">
+            <!-- Card 1 -->
+            <article
+              class="card card--primary animate-on-scroll"
+              data-stat-card
+            >
+              <div class="card-icon card-icon--primary">👀</div>
+              <div
+                class="stat-value"
+                data-counter
+                data-target="53"
+              >
+                0%
+              </div>
+              <div class="stat-label">Học sinh từng chứng kiến bạo lực</div>
+              <p class="stat-desc">
+                Hơn một nửa học sinh cho biết đã từng nhìn thấy hành vi bạo lực
+                trong khuôn viên trường học.
+              </p>
+            </article>
+
+            <!-- Card 2 -->
+            <article
+              class="card card--coral animate-on-scroll"
+              data-stat-card
+            >
+              <div class="card-icon card-icon--coral">😢</div>
+              <div
+                class="stat-value"
+                data-counter
+                data-target="26"
+              >
+                0%
+              </div>
+              <div class="stat-label">Học sinh là nạn nhân</div>
+              <p class="stat-desc">
+                Cứ 4 học sinh thì có gần 1 em từng trực tiếp là nạn nhân của
+                bạo lực học đường ở nhiều mức độ khác nhau.
+              </p>
+            </article>
+
+            <!-- Card 3 -->
+            <article
+              class="card card--soft-orange animate-on-scroll"
+              data-stat-card
+            >
+              <div class="card-icon card-icon--soft-orange">📈</div>
+              <div
+                class="stat-value"
+                data-counter
+                data-target="14000"
+              >
+                0+
+              </div>
+              <div class="stat-label">Vụ việc được ghi nhận mỗi năm</div>
+              <p class="stat-desc">
+                Hàng chục nghìn vụ việc liên quan đến bạo lực học đường được
+                ghi nhận, chưa kể vô số trường hợp bị che giấu.
+              </p>
+            </article>
+
+            <!-- Card 4 -->
+            <article
+              class="card card--purple animate-on-scroll"
+              data-stat-card
+            >
+              <div class="card-icon card-icon--purple">🤐</div>
+              <div
+                class="stat-value"
+                data-counter
+                data-target="70"
+              >
+                0%
+              </div>
+              <div class="stat-label">Vụ việc không được báo cáo</div>
+              <p class="stat-desc">
+                Phần lớn nạn nhân im lặng vì sợ hãi, xấu hổ hoặc thiếu niềm tin,
+                khiến bạo lực càng âm thầm lan rộng.
+              </p>
+            </article>
+          </div>
+
+          <!-- Infographic banner -->
+          <div class="stats-infographic animate-on-scroll">
+            <div class="stats-infographic-visual">
+              <div class="stats-infographic-overlay"></div>
+              <div class="stats-infographic-caption">
+                <strong>Infographic minh họa:</strong>
+                Mỗi chấm tròn là một câu chuyện, một cảm xúc – đôi khi là tổn
+                thương mà chúng ta không nhìn thấy bằng mắt thường.
+              </div>
+            </div>
+            <div class="stats-infographic-content">
+              <div class="badge-inline">
+                📚
+                <span>Thông điệp từ chuyên gia tâm lý học đường</span>
+              </div>
+              <p style="font-size: 0.92rem; margin: 0.4rem 0 0.2rem">
+                Bạo lực học đường không chỉ để lại vết thương ngoài da mà còn
+                là những <strong>vết sẹo tâm lý</strong> rất khó chữa lành.
+                Nạn nhân có thể mang theo cảm giác sợ hãi, tự ti trong nhiều
+                năm liền.
+              </p>
+              <p
+                style="
+                  font-size: 0.9rem;
+                  color: var(--muted-foreground);
+                  margin: 0;
+                "
+              >
+                Phòng ngừa sớm, hỗ trợ kịp thời và tạo môi trường an toàn để
+                học sinh dám lên tiếng chính là chìa khóa để giảm thiểu bạo
+                lực.
+              </p>
+
+              <div class="progress-pills">
+                <div class="progress-pill">
+                  🔔 Khoảng <strong>85%</strong> học sinh bị bạo lực cho biết
+                  cảm thấy <strong>lo lắng khi đến trường</strong>.
+                </div>
+                <div class="progress-pill">
+                  📉 Gần <strong>40%</strong> em bị ảnh hưởng đến kết quả học
+                  tập và khó tập trung trong giờ học.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== SECTION 2: CÁC KIỂU BẠO LỰC ========== -->
+      <section
+        id="types"
+        class="section"
+      >
+        <div class="container">
+          <div class="section-header animate-on-scroll">
+            <div
+              class="section-kicker"
+              style="
+                background-color: var(--light-purple);
+                color: var(--light-purple-foreground);
+              "
+            >
+              <span
+                class="section-kicker-dot"
+                style="background-color: var(--light-purple-foreground)"
+              ></span>
+              <span>Nhận diện để phòng tránh</span>
+            </div>
+            <h2 class="section-title">
+              Các hình thức <span>bạo lực học đường phổ biến</span>
+            </h2>
+            <p class="section-subtitle">
+              Bạo lực học đường không chỉ là đánh nhau. Đó còn là lời nói, cử
+              chỉ, hành động, tin nhắn... gây tổn thương về thể chất và tinh
+              thần cho bạn bè xung quanh.
+            </p>
+          </div>
+
+          <div class="types-grid">
+            <!-- Thể chất -->
+            <article class="type-card animate-on-scroll">
+              <div class="type-card-inner">
+                <div class="type-icon type-icon--physical">✊</div>
+                <h3 class="type-title">Bạo lực thể chất</h3>
+                <p class="type-desc">
+                  Đánh đập, xô đẩy, kéo tóc, tát, đá, dùng vật sắc nhọn hoặc đồ
+                  vật gây thương tích cho người khác.
+                </p>
+                <div class="type-examples-title">Ví dụ:</div>
+                <ul class="type-examples-list">
+                  <li>
+                    <span
+                      class="type-bullet"
+                      style="background-color: var(--coral)"
+                    ></span>
+                    Đánh nhau trong sân trường
+                  </li>
+                  <li>
+                    <span
+                      class="type-bullet"
+                      style="background-color: var(--coral)"
+                    ></span>
+                    Bắt nạt bạn yếu hơn bằng vũ lực
+                  </li>
+                  <li>
+                    <span
+                      class="type-bullet"
+                      style="background-color: var(--coral)"
+                    ></span>
+                    Tấn công tập thể vào một bạn
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Tinh thần -->
+            <article class="type-card animate-on-scroll">
+              <div class="type-card-inner">
+                <div class="type-icon type-icon--mental">💬</div>
+                <h3 class="type-title">Bạo lực tinh thần</h3>
+                <p class="type-desc">
+                  Chửi bới, sỉ nhục, đe dọa, cô lập, đặt biệt danh nhạy cảm,
+                  tung tin đồn ác ý nhằm hạ thấp danh dự người khác.
+                </p>
+                <div class="type-examples-title">Ví dụ:</div>
+                <ul class="type-examples-list">
+                  <li>
+                    <span
+                      class="type-bullet"
+                      style="background-color: var(--light-purple-foreground)"
+                    ></span>
+                    Nói xấu sau lưng, bịa chuyện
+                  </li>
+                  <li>
+                    <span
+                      class="type-bullet"
+                      style="background-color: var(--light-purple-foreground)"
+                    ></span>
+                    Đặt biệt danh xúc phạm ngoại hình
+                  </li>
+                  <li>
+                    <span
+                      class="type-bullet"
+                      style="background-color: var(--light-purple-foreground)"
+                    ></span>
+                    Cố ý cô lập không cho chơi cùng
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Mạng -->
+            <article class="type-card animate-on-scroll">
+              <div class="type-card-inner">
+                <div class="type-icon type-icon--cyber">📱</div>
+                <h3 class="type-title">Bạo lực trên mạng</h3>
+                <p class="type-desc">
+                  Quấy rối, xúc phạm qua mạng xã hội, phát tán hình ảnh, video
+                  riêng tư, lập nhóm nói xấu hay tấn công bạn trên Internet.
+                </p>
+                <div class="type-examples-title">Ví dụ:</div>
+                <ul class="type-examples-list">
+                  <li>
+                    <span
+                      class="type-bullet"
+                      style="background-color: var(--primary)"
+                    ></span>
+                    Đăng bài bóc phốt, chế giễu trên mạng
+                  </li>
+                  <li>
+                    <span
+                      class="type-bullet"
+                      style="background-color: var(--primary)"
+                    ></span>
+                    Tung ảnh, clip riêng tư không xin phép
+                  </li>
+                  <li>
+                    <span
+                      class="type-bullet"
+                      style="background-color: var(--primary)"
+                    ></span>
+                    Lập nhóm chat chỉ để xúc phạm một bạn
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Tình dục -->
+            <article class="type-card animate-on-scroll">
+              <div class="type-card-inner">
+                <div class="type-icon type-icon--sexual">🚫</div>
+                <h3 class="type-title">Bạo lực tình dục</h3>
+                <p class="type-desc">
+                  Quấy rối bằng lời nói, cử chỉ, hành vi mang tính tình dục
+                  không được đồng ý, khiến người khác khó chịu, hoảng sợ.
+                </p>
+                <div class="type-examples-title">Ví dụ:</div>
+                <ul class="type-examples-list">
+                  <li>
+                    <span
+                      class="type-bullet"
+                      style="background-color: var(--soft-orange-foreground)"
+                    ></span>
+                    Bình luận khiếm nhã về cơ thể
+                  </li>
+                  <li>
+                    <span
+                      class="type-bullet"
+                      style="background-color: var(--soft-orange-foreground)"
+                    ></span>
+                    Cố tình chạm, đụng chạm không phù hợp
+                  </li>
+                  <li>
+                    <span
+                      class="type-bullet"
+                      style="background-color: var(--soft-orange-foreground)"
+                    ></span>
+                    Ép buộc chụp ảnh, gửi hình nhạy cảm
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Tài chính -->
+            <article class="type-card animate-on-scroll">
+              <div class="type-card-inner">
+                <div class="type-icon type-icon--financial">💸</div>
+                <h3 class="type-title">Bạo lực tài chính</h3>
+                <p class="type-desc">
+                  Cướp đồ, ép mượn tiền không trả, bắt nạt để đòi tiền, phạt
+                  tiền vô lý hoặc bắt mua đồ không mong muốn.
+                </p>
+                <div class="type-examples-title">Ví dụ:</div>
+                <ul class="type-examples-list">
+                  <li>
+                    <span
+                      class="type-bullet"
+                      style="background-color: var(--pastel-green-foreground)"
+                    ></span>
+                    Bắt nạt để đòi tiền “bảo kê”
+                  </li>
+                  <li>
+                    <span
+                      class="type-bullet"
+                      style="background-color: var(--pastel-green-foreground)"
+                    ></span>
+                    Mượn tiền nhiều lần nhưng cố tình không trả
+                  </li>
+                  <li>
+                    <span
+                      class="type-bullet"
+                      style="background-color: var(--pastel-green-foreground)"
+                    ></span>
+                    Cướp sách vở, đồ dùng học tập
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Cảm xúc -->
+            <article class="type-card animate-on-scroll">
+              <div class="type-card-inner">
+                <div class="type-icon type-icon--emotional">💔</div>
+                <h3 class="type-title">Bạo lực cảm xúc</h3>
+                <p class="type-desc">
+                  Đe dọa, thao túng tâm lý, nói những lời khiến người khác cảm
+                  thấy vô dụng, tự ti, hoang mang, luôn sống trong lo sợ.
+                </p>
+                <div class="type-examples-title">Ví dụ:</div>
+                <ul class="type-examples-list">
+                  <li>
+                    <span
+                      class="type-bullet"
+                      style="background-color: var(--light-purple-foreground)"
+                    ></span>
+                    Dùng lời nói để điều khiển, đe dọa
+                  </li>
+                  <li>
+                    <span
+                      class="type-bullet"
+                      style="background-color: var(--light-purple-foreground)"
+                    ></span>
+                    Dọa đăng bí mật nếu không nghe lời
+                  </li>
+                  <li>
+                    <span
+                      class="type-bullet"
+                      style="background-color: var(--light-purple-foreground)"
+                    ></span>
+                    Gây áp lực khiến bạn luôn cảm thấy có lỗi
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div
+            class="animate-on-scroll"
+            style="margin-top: 2.1rem"
+          >
+            <div
+              style="
+                border-radius: 1.8rem;
+                padding: 1.2rem 1.3rem;
+                background: var(--gradient-hero);
+                color: white;
+                text-align: center;
+              "
+            >
+              <h3 style="margin: 0 0 0.4rem; font-size: 1.2rem">
+                Không có hình thức bạo lực nào là “cho vui”!
+              </h3>
+              <p style="margin: 0; font-size: 0.9rem; color: hsla(0, 0%, 100%, 0.9)">
+                Nếu bạn thấy ai đó bị xúc phạm, chế giễu, đánh đập hay bị cô
+                lập – hãy
+                <strong>lên tiếng</strong>
+                và tìm sự giúp đỡ ngay. Bạn không đơn độc, luôn có thầy cô,
+                bạn bè và gia đình ở bên cạnh.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== SECTION 3: CÁCH PHÒNG TRÁNH (TIMELINE) ========== -->
+      <section
+        id="prevention"
+        class="section section--muted"
+      >
+        <div class="container">
+          <div class="section-header animate-on-scroll">
+            <div
+              class="section-kicker"
+              style="
+                background-color: var(--pastel-green);
+                color: var(--pastel-green-foreground);
+              "
+            >
+              <span
+                class="section-kicker-dot"
+                style="background-color: var(--pastel-green-foreground)"
+              ></span>
+              <span>Cùng hành động</span>
+            </div>
+            <h2 class="section-title">
+              6 bước <span>phòng tránh bạo lực học đường</span>
+            </h2>
+            <p class="section-subtitle">
+              Những gợi ý đơn giản, gần gũi giúp học sinh chủ động bảo vệ bản
+              thân và bạn bè khỏi bạo lực học đường.
+            </p>
+          </div>
+
+          <div class="timeline">
+            <div class="timeline-line"></div>
+
+            <!-- Bước 1 -->
+            <div class="timeline-step animate-on-scroll">
+              <div class="timeline-badge">1</div>
+              <div class="timeline-card timeline-card--left">
+                <div
+                  class="timeline-card-icon"
+                  style="
+                    background-color: hsla(210, 100%, 90%, 1);
+                    color: var(--primary);
+                  "
+                >
+                  🗣
+                </div>
+                <h3 class="timeline-title">Lên tiếng khi chứng kiến</h3>
+                <p class="timeline-desc">
+                  Đừng im lặng khi thấy bạn bị bắt nạt. Hãy tìm sự giúp đỡ từ
+                  thầy cô, phụ huynh hoặc người lớn đáng tin cậy.
+                </p>
+                <div class="timeline-tip-row">
+                  <span class="timeline-tip-icon">✅</span>
+                  <span>Nói ngay với giáo viên chủ nhiệm hoặc giáo viên bộ môn.</span>
+                </div>
+                <div class="timeline-tip-row">
+                  <span class="timeline-tip-icon">✅</span>
+                  <span>
+                    Nếu sợ, hãy viết thư ẩn danh hoặc nhờ một người bạn tin
+                    tưởng kể lại.
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bước 2 -->
+            <div class="timeline-step animate-on-scroll">
+              <div class="timeline-badge">2</div>
+              <div class="timeline-card timeline-card--right">
+                <div
+                  class="timeline-card-icon"
+                  style="
+                    background-color: hsla(140, 50%, 88%, 1);
+                    color: var(--pastel-green-foreground);
+                  "
+                >
+                  🤝
+                </div>
+                <h3 class="timeline-title">Xây dựng tình bạn tích cực</h3>
+                <p class="timeline-desc">
+                  Kết bạn với những người tôn trọng nhau, sẵn sàng chia sẻ và
+                  không cổ vũ bạo lực.
+                </p>
+                <div class="timeline-tip-row">
+                  <span class="timeline-tip-icon">✅</span>
+                  <span>Tránh xa các nhóm hay gây sự, hay nói xấu người khác.</span>
+                </div>
+                <div class="timeline-tip-row">
+                  <span class="timeline-tip-icon">✅</span>
+                  <span>
+                    Hỗ trợ bạn mới, bạn yếu thế để không ai bị bỏ lại một
+                    mình.
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bước 3 -->
+            <div class="timeline-step animate-on-scroll">
+              <div class="timeline-badge">3</div>
+              <div class="timeline-card timeline-card--left">
+                <div
+                  class="timeline-card-icon"
+                  style="
+                    background-color: hsla(30, 100%, 90%, 1);
+                    color: var(--soft-orange-foreground);
+                  "
+                >
+                  🛡
+                </div>
+                <h3 class="timeline-title">Học cách tự bảo vệ bản thân</h3>
+                <p class="timeline-desc">
+                  Giữ bình tĩnh, không khiêu khích lại và ưu tiên rời khỏi nơi
+                  nguy hiểm, tìm người lớn hỗ trợ.
+                </p>
+                <div class="timeline-tip-row">
+                  <span class="timeline-tip-icon">✅</span>
+                  <span>Hạn chế đi một mình ở những nơi vắng người.</span>
+                </div>
+                <div class="timeline-tip-row">
+                  <span class="timeline-tip-icon">✅</span>
+                  <span>
+                    Không mang nhiều tiền, đồ vật giá trị khi đến trường nếu
+                    không thực sự cần.
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bước 4 -->
+            <div class="timeline-step animate-on-scroll">
+              <div class="timeline-badge">4</div>
+              <div class="timeline-card timeline-card--right">
+                <div
+                  class="timeline-card-icon"
+                  style="
+                    background-color: hsla(270, 80%, 92%, 1);
+                    color: var(--light-purple-foreground);
+                  "
+                >
+                  💗
+                </div>
+                <h3 class="timeline-title">Thấu hiểu và đồng cảm</h3>
+                <p class="timeline-desc">
+                  Mỗi người đều có câu chuyện riêng. Một câu nói nhẹ nhàng có
+                  thể làm ấm lòng người khác, nhưng cũng có thể làm tổn
+                  thương.
+                </p>
+                <div class="timeline-tip-row">
+                  <span class="timeline-tip-icon">✅</span>
+                  <span>Đặt mình vào vị trí của người khác trước khi nói.</span>
+                </div>
+                <div class="timeline-tip-row">
+                  <span class="timeline-tip-icon">✅</span>
+                  <span>Tôn trọng sự khác biệt về ngoại hình, tính cách, hoàn cảnh.</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bước 5 -->
+            <div class="timeline-step animate-on-scroll">
+              <div class="timeline-badge">5</div>
+              <div class="timeline-card timeline-card--left">
+                <div
+                  class="timeline-card-icon"
+                  style="
+                    background-color: hsla(210, 100%, 90%, 1);
+                    color: var(--primary);
+                  "
+                >
+                  📚
+                </div>
+                <h3 class="timeline-title">Tìm hiểu kiến thức đúng</h3>
+                <p class="timeline-desc">
+                  Tham gia các buổi ngoại khóa, đọc tài liệu, xem video do
+                  nhà trường và chuyên gia cung cấp về phòng chống bạo lực.
+                </p>
+                <div class="timeline-tip-row">
+                  <span class="timeline-tip-icon">✅</span>
+                  <span>Chủ động hỏi thầy cô khi có điều chưa rõ.</span>
+                </div>
+                <div class="timeline-tip-row">
+                  <span class="timeline-tip-icon">✅</span>
+                  <span>
+                    Chia sẻ lại kiến thức mình học được cho bạn bè, em nhỏ.
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bước 6 -->
+            <div class="timeline-step animate-on-scroll">
+              <div class="timeline-badge">6</div>
+              <div class="timeline-card timeline-card--right">
+                <div
+                  class="timeline-card-icon"
+                  style="
+                    background-color: hsla(210, 100%, 90%, 1);
+                    color: var(--primary);
+                  "
+                >
+                  📞
+                </div>
+                <h3 class="timeline-title">Báo cáo kịp thời, đúng nơi</h3>
+                <p class="timeline-desc">
+                  Khi bạn hoặc người khác đang gặp nguy hiểm, hãy tìm người
+                  lớn tin tưởng hoặc gọi ngay các số hotline hỗ trợ.
+                </p>
+                <div class="timeline-tip-row">
+                  <span class="timeline-tip-icon">✅</span>
+                  <span>Gọi 113 hoặc 1800 1567 trong trường hợp khẩn cấp.</span>
+                </div>
+                <div class="timeline-tip-row">
+                  <span class="timeline-tip-icon">✅</span>
+                  <span>Không xoá bằng chứng (tin nhắn, hình ảnh, video).</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="animate-on-scroll">
+            <div class="prevention-banner">
+              <span style="font-size: 1.1rem">💙</span>
+              <span>
+                Nhớ rằng:
+                <strong>bạn không bao giờ đơn độc</strong>. Luôn có gia đình,
+                thầy cô, bạn bè và các đường dây nóng sẵn sàng lắng nghe và
+                bảo vệ bạn.
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== SECTION 4: BÁO CÁO – HỖ TRỢ ========== -->
+      <section
+        id="report"
+        class="section"
+      >
+        <div class="container">
+          <div class="section-header animate-on-scroll">
+            <div
+              class="section-kicker"
+              style="
+                background-color: var(--coral);
+                color: var(--coral-foreground);
+              "
+            >
+              <span
+                class="section-kicker-dot"
+                style="background-color: var(--coral-foreground)"
+              ></span>
+              <span>Cần hỗ trợ?</span>
+            </div>
+            <h2 class="section-title">
+              Báo cáo & <span>nhận hỗ trợ kịp thời</span>
+            </h2>
+            <p class="section-subtitle">
+              Nếu bạn hoặc ai đó đang là nạn nhân của bạo lực học đường, hãy
+              mạnh dạn báo cáo. Mọi thông tin sẽ được giữ bí mật tuyệt đối.
+            </p>
+          </div>
+
+          <div class="report-grid">
+            <!-- Cột liên hệ nhanh -->
+            <div class="contact-card animate-on-scroll">
+              <h3 style="margin: 0 0 0.5rem; font-size: 1.05rem; font-weight: 700">
+                Liên hệ trực tiếp
+              </h3>
+              <p
+                style="
+                  font-size: 0.87rem;
+                  color: var(--muted-foreground);
+                  margin: 0 0 0.7rem;
+                "
+              >
+                Tùy tình huống, bạn có thể chọn cách liên hệ phù hợp với mình
+                nhất.
+              </p>
+
+              <div class="contact-item">
+                <div
+                  class="contact-icon"
+                  style="
+                    background-color: hsla(210, 100%, 90%, 1);
+                    color: var(--primary);
+                  "
+                >
+                  ☎
+                </div>
+                <div>
+                  <div class="contact-label">Hotline miễn phí</div>
+                  <div class="contact-value">1800 1567</div>
+                  <div class="contact-desc">Tư vấn – hỗ trợ 24/7</div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div
+                  class="contact-icon"
+                  style="
+                    background-color: hsla(140, 50%, 88%, 1);
+                    color: var(--pastel-green-foreground);
+                  "
+                >
+                  ✉
+                </div>
+                <div>
+                  <div class="contact-label">Email hỗ trợ</div>
+                  <div class="contact-value">hotro@antoanhocduong.vn</div>
+                  <div class="contact-desc">
+                    Gửi kèm hình ảnh, bằng chứng nếu có
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div
+                  class="contact-icon"
+                  style="
+                    background-color: hsla(30, 100%, 90%, 1);
+                    color: var(--soft-orange-foreground);
+                  "
+                >
+                  📍
+                </div>
+                <div>
+                  <div class="contact-label">Địa chỉ</div>
+                  <div class="contact-value">
+                    Bộ Giáo dục &amp; Đào tạo
+                  </div>
+                  <div class="contact-desc">
+                    35 Đại Cồ Việt, Hai Bà Trưng, Hà Nội
+                  </div>
+                </div>
+              </div>
+
+              <div class="emergency-card">
+                <div style="display: flex; align-items: center; gap: 0.4rem">
+                  <span style="font-size: 1.2rem">🚨</span>
+                  <div>
+                    <div style="font-size: 0.95rem; font-weight: 700">
+                      Trường hợp khẩn cấp
+                    </div>
+                    <div
+                      style="
+                        font-size: 0.84rem;
+                        color: hsla(0, 0%, 100%, 0.9);
+                      "
+                    >
+                      Nếu bạn hoặc ai đó đang gặp nguy hiểm trực tiếp, hãy gọi
+                      ngay:
+                    </div>
+                  </div>
+                </div>
+                <div class="emergency-actions">
+                  <a
+                    href="tel:113"
+                    class="emergency-link"
+                  >
+                    ☎ 113 – Công an
+                  </a>
+                  <a
+                    href="tel:18001567"
+                    class="emergency-link"
+                  >
+                    ☎ 1800 1567 – Tổng đài Trẻ em
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Cột form báo cáo -->
+            <div class="form-card animate-on-scroll">
+              <h3 style="margin: 0 0 0.75rem; font-size: 1.05rem; font-weight: 700">
+                Gửi báo cáo bạo lực học đường
+              </h3>
+              <form id="report-form">
+                <div class="form-row">
+                  <label
+                    for="name"
+                    class="form-label"
+                    >Họ và tên</label
+                  >
+                  <input
+                    id="name"
+                    name="name"
+                    type="text"
+                    class="form-input"
+                    placeholder="Nhập họ và tên của bạn"
+                    required
+                  />
+                </div>
+
+                <div class="form-row">
+                  <label
+                    for="school"
+                    class="form-label"
+                    >Trường học</label
+                  >
+                  <input
+                    id="school"
+                    name="school"
+                    type="text"
+                    class="form-input"
+                    placeholder="Tên trường (ví dụ: THPT A, THPT B...)"
+                    required
+                  />
+                </div>
+
+                <div class="form-row form-row-inline">
+                  <div>
+                    <label
+                      for="email"
+                      class="form-label"
+                      >Email</label
+                    >
+                    <input
+                      id="email"
+                      name="email"
+                      type="email"
+                      class="form-input"
+                      placeholder="email@example.com"
+                    />
+                  </div>
+                  <div>
+                    <label
+                      for="phone"
+                      class="form-label"
+                      >Số điện thoại</label
+                    >
+                    <input
+                      id="phone"
+                      name="phone"
+                      type="tel"
+                      class="form-input"
+                      placeholder="0123 456 789"
+                    />
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <label
+                    for="description"
+                    class="form-label"
+                    >Mô tả sự việc</label
+                  >
+                  <textarea
+                    id="description"
+                    name="description"
+                    class="form-textarea"
+                    placeholder="Hãy mô tả chi tiết sự việc, thời gian, địa điểm, đối tượng liên quan..."
+                    required
+                  ></textarea>
+                </div>
+
+                <div class="form-row">
+                  <label class="form-label">Hình ảnh / Bằng chứng (tuỳ chọn)</label>
+                  <label class="upload-dropzone">
+                    <input
+                      type="file"
+                      id="evidence"
+                      name="evidence"
+                      style="display: none"
+                      multiple
+                    />
+                    <span>Kéo thả hoặc bấm để chọn file</span>
+                    <div style="margin-top: 0.35rem; font-size: 0.78rem">
+                      Hỗ trợ: PNG, JPG, PDF (tối đa 10MB / file)
+                    </div>
+                  </label>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-hint">
+                    <span class="form-hint-icon">🔒</span>
+                    <span>
+                      Mọi thông tin bạn cung cấp được
+                      <strong>bảo mật tuyệt đối</strong> và chỉ dùng để hỗ trợ
+                      xử lý vụ việc. Hãy yên tâm chia sẻ để nhận được sự giúp
+                      đỡ tốt nhất.
+                    </span>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <button
+                    id="submit-btn"
+                    type="submit"
+                    class="btn btn-primary btn-ripple"
+                    style="width: 100%; justify-content: center"
+                  >
+                    📨
+                    <span>Gửi báo cáo</span>
+                  </button>
+                  <div
+                    id="form-message"
+                    style="
+                      margin-top: 0.5rem;
+                      font-size: 0.82rem;
+                      color: var(--pastel-green-foreground);
+                      display: none;
+                    "
+                  >
+                    Cảm ơn bạn đã dũng cảm lên tiếng! Báo cáo đã được ghi nhận
+                    (mô phỏng – không gửi thật).
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== SECTION 5: VIDEO – TÀI LIỆU ========== -->
+      <section
+        id="resources"
+        class="section section--muted"
+      >
+        <div class="container">
+          <div class="section-header animate-on-scroll">
+            <div
+              class="section-kicker"
+              style="
+                background-color: hsla(210, 100%, 92%, 1);
+                color: var(--primary);
+              "
+            >
+              <span
+                class="section-kicker-dot"
+                style="background-color: var(--primary)"
+              ></span>
+              <span>Video & Tài liệu tuyên truyền</span>
+            </div>
+            <h2 class="section-title">
+              Kho <span>tài nguyên đa phương tiện</span>
+            </h2>
+            <p class="section-subtitle">
+              Xem các video tuyên truyền, tải sổ tay, infographic và tài liệu
+              dành cho học sinh, giáo viên, phụ huynh về phòng chống bạo lực
+              học đường.
+            </p>
+          </div>
+
+          <div class="resources-grid">
+            <!-- Video player + thumbnails -->
+            <div class="video-player-card animate-on-scroll">
+              <div class="video-frame">
+                <div class="video-iframe">
+                  <!-- Default video -->
+                  <iframe
+                    id="main-video"
+                    src="anh5.jpg"
+                    title="Video tuyên truyền phòng chống bạo lực học đường"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen
+                  ></iframe>
+                </div>
+              </div>
+              <div class="video-info-title" id="video-title">
+                Bạo lực học đường – Hiểu để phòng tránh
+              </div>
+              <div class="video-info-desc" id="video-desc">
+                Video tuyên truyền giúp học sinh, giáo viên và phụ huynh nhận
+                diện các hình thức bạo lực và cách phòng tránh hiệu quả.
+              </div>
+
+              <div class="video-thumbs-row">
+                <!-- Thumb 1 -->
+                <button
+                  class="video-thumb video-thumb--active"
+                  data-video-src="video1.mp4"
+                  data-video-title="Bạo lực học đường – Hiểu để phòng tránh"
+                  data-video-desc="Giải thích các khái niệm bạo lực học đường và hậu quả để lại, giúp học sinh hiểu đây không phải chuyện đùa."
+                >
+                  <div class="video-thumb-img">
+                    <img
+                      src="anh5.jpg"
+                      alt="Học sinh cười nói trong lớp học an toàn, không bạo lực"
+                    />
+                    <div class="video-thumb-overlay">▶</div>
+                  </div>
+                  <div class="video-thumb-caption">
+                    Hiểu đúng về bạo lực học đường
+                  </div>
+                </button>
+
+                <!-- Thumb 2 -->
+                <button
+                  class="video-thumb"
+                  data-video-src="video2.mp4"
+                  data-video-title="Kỹ năng ứng phó khi bị bắt nạt"
+                  data-video-desc="Bộ kỹ năng đơn giản giúp học sinh bình tĩnh xử lý khi bị bắt nạt hoặc chứng kiến bạn bè bị tổn thương."
+                >
+                  <div class="video-thumb-img">
+                    <img
+                      src="anh3.jpg"
+                      alt="Nhóm học sinh trò chuyện với giáo viên về kỹ năng ứng phó bạo lực học đường"
+                    />
+                    <div class="video-thumb-overlay">▶</div>
+                  </div>
+                  <div class="video-thumb-caption">Kỹ năng ứng phó với bạo lực học </div>
+                </button>
+
+                <!-- Thumb 3 -->
+                <button
+                  class="video-thumb"
+                  data-video-src="video3.mp4"
+                  data-video-title="Xây dựng môi trường học tập lành mạnh"
+                  data-video-desc="Chia sẻ cách xây dựng môi trường lành mạnh, tôn trọng và nâng đỡ lẫn nhau ở trường."
+                >
+                  <div class="video-thumb-img">
+                    <img
+                      src="anh4.jpg"
+                      alt="Học sinh nắm tay và cười trên sân trường đầy màu sắc"
+                    />
+                    <div class="video-thumb-overlay">▶</div>
+                  </div>
+                  <div class="video-thumb-caption">Xây dựng môi trường học tập lành mạnh</div>
+                </button>
+
+                <!-- Thumb 4 -->
+                <button
+                  class="video-thumb"
+                  data-video-src="video4.mp4"
+                  data-video-title="Các vụ bạo lực học đường hiện nay "
+                  data-video-desc="Video gửi đến phụ huynh và giáo viên về cách cùng phối hợp xây dựng môi trường an toàn cho học sinh."
+                >
+                  <div class="video-thumb-img">
+                    <img
+                      src="anh1.jpg"
+                      alt="Giáo viên, phụ huynh và học sinh ngồi trao đổi trong phòng tư vấn học đường"
+                    />
+                    <div class="video-thumb-overlay">▶</div>
+                  </div>
+                  <div class="video-thumb-caption">
+                    Các vụ bạo lực học đường gần đây 
+                  </div>
+                </button>
+              </div>
+            </div>
+
+            <!-- Documents & link -->
+            <div class="animate-on-scroll">
+              <h3
+                style="
+                  margin: 0 0 0.75rem;
+                  font-size: 1.05rem;
+                  font-weight: 700;
+                "
+              >
+                Tài liệu tải về
+              </h3>
+
+              <div class="documents-grid">
+                <article class="doc-card">
+                  <div style="font-weight: 600">
+                    Sổ tay phòng chống bạo lực học đường
+                  </div>
+                  <div style="font-size: 0.8rem; color: var(--muted-foreground)">
+                    PDF • 2.5MB
+                  </div>
+                  <div class="doc-pill doc-pill--primary">
+                    📘
+                    <span>Tài liệu tuyên truyền phòng chống</span>
+                    <a href="https://phunu.khanhhoa.gov.vn/article/tai-lieu-tuyen-truyen/tai-lieu-tuyen-truyen-phong-chong-bao-luc-hoc-duong.html" style="background:none; border:none; color:inherit; text-decoration:none;">
+                       Xem thêm
+                       </a>
+                  </div>
+                </article>
+
+                <article class="doc-card">
+                  <div style="font-weight: 600">
+                    Hướng dẫn tổ chức giờ sinh hoạt chủ đề
+                  </div>
+                  <div style="font-size: 0.8rem; color: var(--muted-foreground)">
+                    PDF • 1.8MB
+                  </div>
+                  <div class="doc-pill doc-pill--green">
+                    🧑‍🏫
+                    <span>Tài liệu dành cho giáo viên</span>
+                    <a href="https://storage-vnportal.vnpt.vn/sla-khdn/2862/banner/2595_qd_bgddt_pcblhd-xhtd-cap-thpt.pdf" style="background:none; border:none; color:inherit; text-decoration:none;">
+                       Xem thêm
+                       </a>
+
+                  </div>
+                </article>
+
+                <article class="doc-card">
+                  <div style="font-weight: 600">
+                    Các biện pháp ngăn chặn những hành vi
+                  </div>
+                  <div style="font-size: 0.8rem; color: var(--muted-foreground)">
+                    PNG • 850KB
+                  </div>
+                  <div class="doc-pill doc-pill--orange">
+                    🖼
+                    <span>Báo Pháp luật & Xã hội nêu rõ</span>
+                    <a href="https://phapluatxahoi.kinhtedothi.vn/phai-co-che-tai-manh-de-ngan-bao-luc-hoc-duong-437645.html" style="background:none; border:none; color:inherit; text-decoration:none;">
+                       Xem thêm
+                       </a>
+
+                  </div>
+                </article>
+
+                <article class="doc-card">
+                  <div style="font-weight: 600">
+                    Tổng quan tình hình nghiên cứu
+                  </div>
+                  <div style="font-size: 0.8rem; color: var(--muted-foreground)">
+                    PDF • 1.2MB
+                  </div>
+                  <div class="doc-pill doc-pill--purple">
+                    📝
+                    <span>Các công trình nghiên cứu</span>
+                    <a href="https://doithoaiphattrien.vn/vi/news/tap-chi-truyen-thong-va-phat-trien-so-2-2024/tong-quan-tinh-hinh-nghien-cuu-ve-bao-luc-hoc-duong-tren-the-gioi-va-viet-nam-12221.html" style="background:none; border:none; color:inherit; text-decoration:none;">
+                       Xem thêm
+                       </a>
+                  </div>
+                </article>
+              </div>
+
+              <div class="resources-banner">
+                <div>
+                  <div style="font-weight: 700; margin-bottom: 0.2rem">
+                    Cần thêm tài liệu chính thống?
+                  </div>
+                  <div
+                    style="
+                      font-size: 0.87rem;
+                      color: hsla(0, 0%, 100%, 0.9);
+                    "
+                  >
+                    Truy cập cổng thông tin của Bộ Giáo dục &amp; Đào tạo để xem
+                    đầy đủ văn bản, hướng dẫn và tài liệu đào tạo.
+                  </div>
+                </div>
+                <button
+                  class="btn btn-outline btn-ripple"
+                  type="button"
+                  onclick="window.open('https://moet.gov.vn', '_blank')"
+                  style="
+                    border-color: white;
+                    color: white;
+                    padding-inline: 1.3rem;
+                  "
+                >
+                  🌐
+                  <span>Đến website Bộ GD&ĐT</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================== FOOTER ================== -->
+    <footer>
+      <div class="footer-top">
+        <div class="container">
+          <div class="footer-banner">
+            <h3 class="footer-banner-title">
+              “Mỗi học sinh là một người hùng khi biết lên tiếng!”
+            </h3>
+            <p class="footer-banner-desc">
+              Chung tay xây dựng môi trường học đường
+              <strong>an toàn – thân thiện – văn minh</strong>.
+              Hãy nói không với bạo lực học đường, bắt đầu từ những điều nhỏ
+              nhất mỗi ngày.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-main">
+        <div class="container">
+          <div class="footer-grid">
+            <!-- Cột 1 -->
+            <div>
+              <div class="footer-logo">
+                <div class="footer-logo-icon">🛡</div>
+                <div class="footer-logo-text">An Toàn Học Đường</div>
+              </div>
+              <p class="footer-text">
+                Website tuyên truyền phòng, chống bạo lực học đường dành cho
+                học sinh, giáo viên và phụ huynh. Cùng nhau xây dựng môi
+                trường học đường an toàn, nơi mỗi em đều được tôn trọng và yêu
+                thương.
+              </p>
+              <div class="footer-socials">
+                <a
+                  href="#"
+                  class="footer-social-btn"
+                  aria-label="Facebook"
+                  >f</a
+                >
+                <a
+                  href="#"
+                  class="footer-social-btn"
+                  aria-label="YouTube"
+                  >▶</a
+                >
+              </div>
+            </div>
+
+            <!-- Cột 2 -->
+            <div>
+              <h4 class="footer-heading">Liên kết nhanh</h4>
+              <ul class="footer-list">
+                <li>
+                  <span
+                    class="footer-link"
+                    data-scroll-target="#home"
+                    >Trang chủ</span
+                  >
+                </li>
+                <li>
+                  <span
+                    class="footer-link"
+                    data-scroll-target="#statistics"
+                    >Thực trạng</span
+                  >
+                </li>
+                <li>
+                  <span
+                    class="footer-link"
+                    data-scroll-target="#types"
+                    >Các loại bạo lực</span
+                  >
+                </li>
+                <li>
+                  <span
+                    class="footer-link"
+                    data-scroll-target="#prevention"
+                    >Cách phòng tránh</span
+                  >
+                </li>
+                <li>
+                  <span
+                    class="footer-link"
+                    data-scroll-target="#report"
+                    >Báo cáo &amp; Hỗ trợ</span
+                  >
+                </li>
+                <li>
+                  <span
+                    class="footer-link"
+                    data-scroll-target="#resources"
+                    >Video &amp; Tài liệu</span
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <!-- Cột 3 -->
+            <div>
+              <h4 class="footer-heading">Tài nguyên</h4>
+              <ul class="footer-list">
+                <li>
+                  <span class="footer-link">Sổ tay học sinh</span>
+                </li>
+                <li>
+                  <span class="footer-link">Tài liệu cho giáo viên</span>
+                </li>
+                <li>
+                  <span class="footer-link">Hướng dẫn cho phụ huynh</span>
+                </li>
+                <li>
+                  <span
+                    class="footer-link"
+                    data-scroll-target="#resources"
+                    >Video tuyên truyền</span
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <!-- Cột 4 -->
+            <div>
+              <h4 class="footer-heading">Liên hệ hỗ trợ</h4>
+              <div class="footer-contact-item">
+                <div>☎</div>
+                <div>
+                  <div class="footer-contact-label">Hotline 24/7</div>
+                  <div>1800 1567</div>
+                </div>
+              </div>
+              <div class="footer-contact-item">
+                <div>✉</div>
+                <div>
+                  <div class="footer-contact-label">Email</div>
+                  <div>hotro@antoanhocduong.vn</div>
+                </div>
+              </div>
+              <div class="footer-contact-item">
+                <div>📍</div>
+                <div>
+                  <div class="footer-contact-label">Địa chỉ</div>
+                  <div>
+                    Bộ Giáo dục &amp; Đào tạo<br />
+                    35 Đại Cồ Việt, Hai Bà Trưng, Hà Nội
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <div>
+              ©
+              <span id="year"></span>
+             Web An Toàn Học Đường được tạo bởi Duy Hoàng - Hoàng Đạt và Tấn Kiệt 
+            </div>
+            <div>
+              Được xây dựng vì một môi trường học đường không còn bạo
+              lực.
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ================== JAVASCRIPT ================== -->
+    <script>
+      // ---------- Helper: Smooth scroll ----------
+      function smoothScrollTo(targetSelector) {
+        var el = document.querySelector(targetSelector);
+        if (!el) return;
+        var top = el.getBoundingClientRect().top + window.pageYOffset - 80;
+        window.scrollTo({
+          top: top,
+          behavior: "smooth",
+        });
+      }
+
+      // ---------- Loading overlay ----------
+      window.addEventListener("load", function () {
+        setTimeout(function () {
+          var loading = document.getElementById("loading");
+          if (loading) {
+            loading.classList.add("hidden");
+          }
+        }, 1200);
+      });
+
+      // ---------- Navbar scroll effect & links ----------
+      (function () {
+        var navbar = document.getElementById("navbar");
+        var lastScrollY = window.scrollY;
+
+        function handleScroll() {
+          if (!navbar) return;
+          if (window.scrollY > 40) {
+            navbar.classList.add("scrolled");
+          } else {
+            navbar.classList.remove("scrolled");
+          }
+          lastScrollY = window.scrollY;
+        }
+
+        window.addEventListener("scroll", handleScroll);
+        handleScroll();
+
+        // Attach data-scroll-target handlers
+        document.body.addEventListener("click", function (e) {
+          var target = e.target;
+          if (!(target instanceof Element)) return;
+
+          var btn = target.closest("[data-scroll-target]");
+          if (btn) {
+            var sel = btn.getAttribute("data-scroll-target");
+            if (sel) {
+              e.preventDefault();
+              // close mobile menu if open
+              var mobileMenu = document.getElementById("mobile-menu");
+              if (mobileMenu && mobileMenu.style.display === "block") {
+                mobileMenu.style.display = "none";
+              }
+              smoothScrollTo(sel);
+            }
+          }
+        });
+      })();
+
+      // ---------- Mobile menu toggle ----------
+      (function () {
+        var menuBtn = document.getElementById("menu-toggle");
+        var mobileMenu = document.getElementById("mobile-menu");
+        if (!menuBtn || !mobileMenu) return;
+
+        menuBtn.addEventListener("click", function () {
+          if (mobileMenu.style.display === "block") {
+            mobileMenu.style.display = "none";
+          } else {
+            mobileMenu.style.display = "block";
+          }
+        });
+      })();
+
+      // ---------- Animate on scroll ----------
+      (function () {
+        var els = Array.prototype.slice.call(
+          document.querySelectorAll(".animate-on-scroll")
+        );
+        if (els.length === 0) return;
+
+        if ("IntersectionObserver" in window) {
+          var observer = new IntersectionObserver(
+            function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add("is-visible");
+                  observer.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.15 }
+          );
+
+          els.forEach(function (el) {
+            observer.observe(el);
+          });
+        } else {
+          // Fallback: show immediately
+          els.forEach(function (el) {
+            el.classList.add("is-visible");
+          });
+        }
+      })();
+
+      // ---------- Counters in statistics ----------
+      (function () {
+        var counters = Array.prototype.slice.call(
+          document.querySelectorAll("[data-counter]")
+        );
+        if (counters.length === 0) return;
+
+        function animateCounter(el) {
+          var target = parseInt(el.getAttribute("data-target") || "0", 10);
+          var current = 0;
+          var duration = 1800;
+          var startTime = null;
+
+          function step(timestamp) {
+            if (!startTime) startTime = timestamp;
+            var progress = Math.min((timestamp - startTime) / duration, 1);
+            var value = Math.floor(progress * target);
+
+            if (target >= 1000) {
+              el.textContent = value.toLocaleString() + "+";
+            } else {
+              el.textContent = value + "%";
+            }
+
+            if (progress < 1) {
+              requestAnimationFrame(step);
+            }
+          }
+
+          requestAnimationFrame(step);
+        }
+
+        if ("IntersectionObserver" in window) {
+          var observer = new IntersectionObserver(
+            function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  animateCounter(entry.target);
+                  observer.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.3 }
+          );
+          counters.forEach(function (el) {
+            observer.observe(el);
+          });
+        } else {
+          counters.forEach(animateCounter);
+        }
+      })();
+
+      // ---------- Report form (demo) ----------
+      (function () {
+        var form = document.getElementById("report-form");
+        var submitBtn = document.getElementById("submit-btn");
+        var msg = document.getElementById("form-message");
+
+        if (!form || !submitBtn || !msg) return;
+
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          submitBtn.classList.add("btn-disabled");
+          submitBtn.disabled = true;
+          submitBtn.innerHTML = "⏳ Đang gửi...";
+
+          setTimeout(function () {
+            submitBtn.classList.remove("btn-disabled");
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = "📨 <span>Gửi báo cáo</span>";
+
+            msg.style.display = "block";
+            form.reset();
+
+            setTimeout(function () {
+              msg.style.display = "none";
+            }, 4000);
+          }, 1200);
+        });
+
+        // click upload area to open file picker
+        var dropzone = document.querySelector(".upload-dropzone");
+        var evidenceInput = document.getElementById("evidence");
+        if (dropzone && evidenceInput) {
+          dropzone.addEventListener("click", function () {
+            evidenceInput.click();
+          });
+        }
+      })();
+
+      // ---------- Video thumbnails ----------
+      (function () {
+        var mainVideo = document.getElementById("main-video");
+        var titleEl = document.getElementById("video-title");
+        var descEl = document.getElementById("video-desc");
+        var thumbs = Array.prototype.slice.call(
+          document.querySelectorAll(".video-thumb")
+        );
+
+        if (!mainVideo || !titleEl || !descEl || thumbs.length === 0) return;
+
+        thumbs.forEach(function (thumb) {
+          thumb.addEventListener("click", function () {
+            var src = thumb.getAttribute("data-video-src");
+            var title = thumb.getAttribute("data-video-title");
+            var desc = thumb.getAttribute("data-video-desc");
+            if (!src) return;
+
+            // Update iframe (reset by removing query params)
+            mainVideo.src = src;
+
+            if (title) titleEl.textContent = title;
+            if (desc) descEl.textContent = desc;
+
+            thumbs.forEach(function (t) {
+              t.classList.remove("video-thumb--active");
+            });
+            thumb.classList.add("video-thumb--active");
+          });
+        });
+      })();
+
+      // ---------- Footer year ----------
+      (function () {
+        var yearEl = document.getElementById("year");
+        if (yearEl) {
+          yearEl.textContent = new Date().getFullYear();
+        }
+      })();
+    </script>
+  </body>
+</html>
